@@ -1,0 +1,17 @@
+category,n,mean_elo,best,worst,median_earnings,top_major,bottom_major
+Arts,8,2087.8,2400.5,1848.5,30750.0,"Film, Video and Photographic Arts",Miscellaneous Fine Arts
+Physical Sciences,10,1903.5,2660.6,1324.5,39500.0,Astronomy and Astrophysics,Multi-Disciplinary or General Science
+Biology & Life Science,14,1766.4,2263.2,1292.5,36300.0,Neuroscience,Miscellaneous Biology
+Humanities & Liberal Arts,15,1738.6,2121.5,1422.8,32000.0,Philosophy and Religious Studies,Composition and Rhetoric
+Communications & Journalism,4,1727.8,1916.6,1483.8,35000.0,Journalism,Communications
+Engineering,29,1711.1,2451.8,851.5,57000.0,Aerospace Engineering,Industrial Production Technologies
+Computers & Mathematics,11,1647.3,2016.7,1299.9,45000.0,Computer Science,Communication Technologies
+Social Science,9,1539.2,2108.6,1024.3,38000.0,International Relations,Miscellaneous Social Sciences
+Psychology & Social Work,9,1406.0,1918.3,808.1,30000.0,Clinical Psychology,Human Services and Community Organization
+Law & Public Policy,5,1403.4,1857.7,853.2,36000.0,Pre-Law and Legal Studies,Court Reporting
+Business,13,1238.2,1722.8,702.6,40000.0,Finance,Miscellaneous Business & Medical Administration
+Industrial Arts & Consumer Services,7,1228.1,1949.2,531.0,35000.0,Military Technologies,Family and Consumer Sciences
+Health,12,1166.1,1682.2,733.5,35000.0,"Pharmacy, Pharmaceutical Sciences and Administration",Medical Assisting Services
+Interdisciplinary,1,1159.8,1159.8,1159.8,35000.0,Multi/Interdisciplinary Studies,Multi/Interdisciplinary Studies
+Agriculture & Natural Resources,10,1151.6,1627.7,794.6,35000.0,Forestry,Miscellaneous Agriculture
+Education,16,838.3,1357.4,532.3,32750.0,Language and Drama Education,Miscellaneous Education

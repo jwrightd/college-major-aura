@@ -1,0 +1,98 @@
+{
+  "n_majors": 173,
+  "target": "Elo (pooled Bradley-Terry rating)",
+  "spearman_with_elo": {
+    "log_median_earnings": {
+      "rho": 0.22342653002869708,
+      "p": 0.0031281208320378955
+    },
+    "earnings_spread": {
+      "rho": 0.21347823087531356,
+      "p": 0.004800934842051665
+    },
+    "unemployment_rate": {
+      "rho": 0.2145428165639117,
+      "p": 0.004589819287394604
+    },
+    "share_women": {
+      "rho": -0.24726017220763966,
+      "p": 0.0010752148702141895
+    },
+    "log_total_grads": {
+      "rho": 0.04036809324022517,
+      "p": 0.5990435056542815
+    },
+    "college_job_share": {
+      "rho": 0.12436117852097645,
+      "p": 0.10407632700132669
+    },
+    "low_wage_share": {
+      "rho": 0.11327164606625105,
+      "p": 0.13901284280231763
+    },
+    "part_time_share": {
+      "rho": 0.25674447892246094,
+      "p": 0.0006743742440237769
+    }
+  },
+  "job_market_model": {
+    "ridge": {
+      "cv_r2": 0.3087572755484393,
+      "cv_r2_sd": 0.016012717756749475,
+      "cv_mae_elo": 305.85462631538996
+    },
+    "random_forest": {
+      "cv_r2": 0.3694439692454363,
+      "cv_r2_sd": 0.02986702411143612,
+      "cv_mae_elo": 286.5298099826954
+    },
+    "gradient_boosting": {
+      "cv_r2": 0.35315251654384766,
+      "cv_r2_sd": 0.025970390070391605,
+      "cv_mae_elo": 289.8926433885346
+    }
+  },
+  "with_category_exploratory": {
+    "ridge": {
+      "cv_r2": 0.514693560173259,
+      "cv_r2_sd": 0.02387858542971046,
+      "cv_mae_elo": 250.61649436993315
+    },
+    "random_forest": {
+      "cv_r2": 0.45824708970323985,
+      "cv_r2_sd": 0.025061098191908247,
+      "cv_mae_elo": 266.3622578609388
+    },
+    "gradient_boosting": {
+      "cv_r2": 0.48249219356352313,
+      "cv_r2_sd": 0.020033263793362347,
+      "cv_mae_elo": 260.6627513928716
+    }
+  },
+  "category_only_r2_in_sample": 0.5518684035431893,
+  "shap_mean_abs_elo": {
+    "part_time_share": 134.75764251607455,
+    "log_median_earnings": 106.19512525788763,
+    "share_women": 88.57254270100131,
+    "log_total_grads": 68.93283347765,
+    "college_job_share": 67.34477004111015,
+    "unemployment_rate": 45.130364752395764,
+    "low_wage_share": 45.085917099996095,
+    "earnings_spread": 28.00951582109932
+  },
+  "feature_labels": {
+    "log_median_earnings": "Median earnings (log)",
+    "earnings_spread": "Earnings spread (P75-P25)/median",
+    "unemployment_rate": "Unemployment rate",
+    "share_women": "Share of women",
+    "log_total_grads": "Number of graduates (log)",
+    "college_job_share": "Share in degree-level jobs",
+    "low_wage_share": "Share in low-wage jobs",
+    "part_time_share": "Share working part time"
+  },
+  "earnings_only": {
+    "elo_per_doubling_of_earnings": 336.00695030293144,
+    "r2": 0.07279290939938624,
+    "spearman": 0.22342653002869708
+  }
+}

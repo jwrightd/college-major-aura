@@ -1,0 +1,178 @@
+QUESTION
+Someone at a party tells you what they are majoring in. Aura is the effortless presence, mystique and cool factor a person gives off. Which of these two answers gives them more aura?
+
+For every numbered pair below, answer A or B. Forced choice: no ties, no skips.
+
+PAIRS
+001 | A: Social Psychology | B: Business Economics
+002 | A: Computer Science | B: Intercultural and International Studies
+003 | A: Cosmetology Services and Culinary Arts | B: Miscellaneous Business & Medical Administration
+004 | A: Teacher Education: Multiple Levels | B: Engineering Technologies
+005 | A: Applied Mathematics | B: International Business
+006 | A: Computer Networking and Telecommunications | B: Information Sciences
+007 | A: Pharmacy, Pharmaceutical Sciences and Administration | B: Mathematics Teacher Education
+008 | A: Health and Medical Administrative Services | B: Linguistics and Comparative Language and Literature
+009 | A: Physical and Health Education Teaching | B: General Education
+010 | A: Humanities | B: Industrial and Manufacturing Engineering
+011 | A: English Language and Literature | B: Art History and Criticism
+012 | A: Family and Consumer Sciences | B: Community and Public Health
+013 | A: Physical Sciences | B: Psychology
+014 | A: Agricultural Economics | B: Nuclear Engineering
+015 | A: Clinical Psychology | B: Community and Public Health
+016 | A: Mechanical Engineering | B: Information Sciences
+017 | A: Applied Mathematics | B: Library Science
+018 | A: Miscellaneous Engineering | B: Other Foreign Languages
+019 | A: Health and Medical Administrative Services | B: Commercial Art and Graphic Design
+020 | A: Physical Fitness, Parks, Recreation and Leisure | B: Nutrition Sciences
+021 | A: School Student Counseling | B: Military Technologies
+022 | A: Geosciences | B: Physical Sciences
+023 | A: Mechanical Engineering | B: Art History and Criticism
+024 | A: Journalism | B: Transportation Sciences and Technologies
+025 | A: Animal Sciences | B: Human Resources and Personnel Management
+026 | A: International Business | B: General Education
+027 | A: Metallurgical Engineering | B: Mining and Mineral Engineering
+028 | A: Industrial and Organizational Psychology | B: Mass Media
+029 | A: Atmospheric Sciences and Meteorology | B: Engineering Mechanics, Physics and Science
+030 | A: Court Reporting | B: Botany
+031 | A: Health and Medical Administrative Services | B: Court Reporting
+032 | A: Economics | B: French, German, Latin and Other Common Foreign Language Studies
+033 | A: Materials Science | B: Humanities
+034 | A: Mining and Mineral Engineering | B: Composition and Rhetoric
+035 | A: Political Science and Government | B: Communications
+036 | A: Journalism | B: Music
+037 | A: Business Economics | B: Mathematics
+038 | A: International Business | B: Visual and Performing Arts
+039 | A: Film, Video and Photographic Arts | B: Management Information Systems and Statistics
+040 | A: Human Services and Community Organization | B: Materials Science
+041 | A: Operations, Logistics and E-Commerce | B: Early Childhood Education
+042 | A: Oceanography | B: Physical and Health Education Teaching
+043 | A: Miscellaneous Biology | B: Hospitality Management
+044 | A: Biochemical Sciences | B: Public Administration
+045 | A: Miscellaneous Social Sciences | B: Commercial Art and Graphic Design
+046 | A: General Social Sciences | B: Physical and Health Education Teaching
+047 | A: Microbiology | B: Public Administration
+048 | A: Pharmacy, Pharmaceutical Sciences and Administration | B: Pharmacology
+049 | A: Other Foreign Languages | B: Ecology
+050 | A: Management Information Systems and Statistics | B: Food Science
+051 | A: Engineering and Industrial Management | B: Public Administration
+052 | A: Pharmacy, Pharmaceutical Sciences and Administration | B: Social Work
+053 | A: Geosciences | B: Mathematics and Computer Science
+054 | A: Engineering Mechanics, Physics and Science | B: Actuarial Science
+055 | A: Miscellaneous Social Sciences | B: Mathematics
+056 | A: Health and Medical Preparatory Programs | B: Cognitive Science and Biopsychology
+057 | A: Special Needs Education | B: Animal Sciences
+058 | A: Materials Engineering and Materials Science | B: United States History
+059 | A: Mathematics and Computer Science | B: Commercial Art and Graphic Design
+060 | A: Oceanography | B: Engineering Technologies
+061 | A: Art and Music Education | B: Electrical Engineering Technology
+062 | A: Astronomy and Astrophysics | B: Visual and Performing Arts
+063 | A: Electrical Engineering Technology | B: Multi/Interdisciplinary Studies
+064 | A: Mathematics | B: Atmospheric Sciences and Meteorology
+065 | A: Health and Medical Preparatory Programs | B: Nutrition Sciences
+066 | A: Fine Arts | B: General Agriculture
+067 | A: Psychology | B: Ecology
+068 | A: Engineering Technologies | B: French, German, Latin and Other Common Foreign Language Studies
+069 | A: School Student Counseling | B: Nuclear Engineering
+070 | A: Ecology | B: Business Management and Administration
+071 | A: Operations, Logistics and E-Commerce | B: Geosciences
+072 | A: General Medical and Health Services | B: Criminology
+073 | A: Mechanical Engineering Related Technologies | B: Soil Science
+074 | A: Computer and Information Systems | B: Communications
+075 | A: Mathematics and Computer Science | B: Animal Sciences
+076 | A: Computer Engineering | B: Intercultural and International Studies
+077 | A: Philosophy and Religious Studies | B: Soil Science
+078 | A: Management Information Systems and Statistics | B: Geology and Earth Science
+079 | A: Communication Technologies | B: Chemistry
+080 | A: General Medical and Health Services | B: Architectural Engineering
+081 | A: Educational Psychology | B: Social Psychology
+082 | A: Court Reporting | B: Ecology
+083 | A: Pharmacy, Pharmaceutical Sciences and Administration | B: General Education
+084 | A: Food Science | B: Mechanical Engineering Related Technologies
+085 | A: International Relations | B: Communication Technologies
+086 | A: Other Foreign Languages | B: Civil Engineering
+087 | A: Information Sciences | B: Anthropology and Archeology
+088 | A: General Education | B: Multi/Interdisciplinary Studies
+089 | A: Accounting | B: School Student Counseling
+090 | A: Mechanical Engineering Related Technologies | B: General Medical and Health Services
+091 | A: Management Information Systems and Statistics | B: Language and Drama Education
+092 | A: Elementary Education | B: Psychology
+093 | A: Military Technologies | B: Language and Drama Education
+094 | A: Agriculture Production and Management | B: Mathematics Teacher Education
+095 | A: Physiology | B: Engineering Mechanics, Physics and Science
+096 | A: Construction Services | B: Human Resources and Personnel Management
+097 | A: General Education | B: General Engineering
+098 | A: Engineering and Industrial Management | B: Social Science or History Teacher Education
+099 | A: Philosophy and Religious Studies | B: Interdisciplinary Social Sciences
+100 | A: Health and Medical Administrative Services | B: Political Science and Government
+101 | A: Military Technologies | B: Hospitality Management
+102 | A: Transportation Sciences and Technologies | B: Drama and Theater Arts
+103 | A: Information Sciences | B: Geological and Geophysical Engineering
+104 | A: Anthropology and Archeology | B: General Education
+105 | A: Computer and Information Systems | B: Mechanical Engineering Related Technologies
+106 | A: Pharmacy, Pharmaceutical Sciences and Administration | B: Genetics
+107 | A: Mass Media | B: Architectural Engineering
+108 | A: Journalism | B: Art and Music Education
+109 | A: Language and Drama Education | B: Computer and Information Systems
+110 | A: Mathematics and Computer Science | B: Pharmacy, Pharmaceutical Sciences and Administration
+111 | A: Composition and Rhetoric | B: Drama and Theater Arts
+112 | A: Biology | B: Biological Engineering
+113 | A: General Business | B: Actuarial Science
+114 | A: Economics | B: Health and Medical Preparatory Programs
+115 | A: History | B: Social Work
+116 | A: Health and Medical Preparatory Programs | B: Counseling Psychology
+117 | A: Computer Engineering | B: Computer Science
+118 | A: Botany | B: Secondary Teacher Education
+119 | A: Engineering and Industrial Management | B: Transportation Sciences and Technologies
+120 | A: Counseling Psychology | B: Social Science or History Teacher Education
+121 | A: Mechanical Engineering | B: Engineering Technologies
+122 | A: General Medical and Health Services | B: Interdisciplinary Social Sciences
+123 | A: Metallurgical Engineering | B: Operations, Logistics and E-Commerce
+124 | A: Computer Networking and Telecommunications | B: Nuclear Engineering
+125 | A: Materials Engineering and Materials Science | B: Medical Technologies Technicians
+126 | A: Geology and Earth Science | B: Physiology
+127 | A: Computer Science | B: Electrical Engineering Technology
+128 | A: Visual and Performing Arts | B: Linguistics and Comparative Language and Literature
+129 | A: Environmental Science | B: Physiology
+130 | A: Chemical Engineering | B: Nutrition Sciences
+131 | A: Microbiology | B: Finance
+132 | A: United States History | B: Mechanical Engineering Related Technologies
+133 | A: Family and Consumer Sciences | B: Architecture
+134 | A: Marketing and Marketing Research | B: International Business
+135 | A: Computer Administration, Management and Security | B: Agricultural Economics
+136 | A: Applied Mathematics | B: General Engineering
+137 | A: Liberal Arts | B: Aerospace Engineering
+138 | A: Actuarial Science | B: Computer Administration, Management and Security
+139 | A: Mechanical Engineering | B: General Agriculture
+140 | A: Molecular Biology | B: Business Management and Administration
+141 | A: Physical Sciences | B: Environmental Engineering
+142 | A: Computer Administration, Management and Security | B: Early Childhood Education
+143 | A: Theology and Religious Vocations | B: Interdisciplinary Social Sciences
+144 | A: Engineering and Industrial Management | B: Physical and Health Education Teaching
+145 | A: Agriculture Production and Management | B: Aerospace Engineering
+146 | A: Information Sciences | B: Political Science and Government
+147 | A: Nursing | B: Business Economics
+148 | A: Criminal Justice and Fire Protection | B: Computer Engineering
+149 | A: Medical Assisting Services | B: Engineering Technologies
+150 | A: Food Science | B: Language and Drama Education
+151 | A: Electrical Engineering Technology | B: Construction Services
+152 | A: Engineering and Industrial Management | B: Metallurgical Engineering
+153 | A: Electrical, Mechanical and Precision Technologies and Production | B: Studio Arts
+154 | A: Philosophy and Religious Studies | B: Miscellaneous Biology
+155 | A: Mass Media | B: Visual and Performing Arts
+156 | A: Forestry | B: Biological Engineering
+157 | A: Miscellaneous Business & Medical Administration | B: Commercial Art and Graphic Design
+158 | A: Forestry | B: Physical Fitness, Parks, Recreation and Leisure
+159 | A: Mathematics | B: Nutrition Sciences
+160 | A: Geography | B: Oceanography
+161 | A: Geological and Geophysical Engineering | B: Pharmacology
+162 | A: Advertising and Public Relations | B: Physics
+163 | A: Mechanical Engineering | B: General Medical and Health Services
+164 | A: Computer Administration, Management and Security | B: Miscellaneous Education
+165 | A: Operations, Logistics and E-Commerce | B: Biomedical Engineering
+166 | A: Miscellaneous Psychology | B: Electrical, Mechanical and Precision Technologies and Production
+167 | A: Criminal Justice and Fire Protection | B: Nutrition Sciences
+168 | A: Intercultural and International Studies | B: Physical and Health Education Teaching
+169 | A: Mechanical Engineering Related Technologies | B: Nutrition Sciences
+170 | A: Music | B: Nutrition Sciences
+171 | A: Multi-Disciplinary or General Science | B: Counseling Psychology
+172 | A: Physics | B: Information Sciences

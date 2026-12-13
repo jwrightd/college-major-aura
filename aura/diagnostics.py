@@ -204,8 +204,25 @@ def run_all(matches: pd.DataFrame) -> tuple[dict, pd.DataFrame]:
         "cross_validation": cv,
         "split_half": split_half(matches, codes),
         "circular_triads_exploratory": circular_triads(matches, codes),
+        "by_phase": by_phase(matches),
     }
     return report, calib
+
+
+def by_phase(matches: pd.DataFrame) -> dict:
+    """Bias, consistency and judgment-level agreement, split into random pairs
+    (phase 1) and close pairs (phase 2). Ratings are not refit per phase."""
+    out = {}
+    for phase, sub in matches.groupby("phase"):
+        wide = sub.pivot_table(index=["code_a", "code_b"], columns="judge", values="first_won", aggfunc="first").dropna()
+        consistency = order_consistency(sub)
+        out[int(phase)] = {
+            "first_option_rate": {j: float(sub.loc[sub["judge"] == j, "first_won"].mean()) for j in JUDGES},
+            "order_consistency": {j: consistency[j] for j in JUDGES},
+            "judgment_agreement": {f"{a}-{b}": float((wide[a] == wide[b]).mean()) for a, b in combinations(JUDGES, 2)},
+            "cohen_kappa": {f"{a}-{b}": float(cohen_kappa_score(wide[a], wide[b])) for a, b in combinations(JUDGES, 2)},
+        }
+    return out
 
 
 def main() -> None:
@@ -231,6 +248,11 @@ def main() -> None:
     print(f"circular triads: {ct['circular']} of {ct['triangles']} ({ct['circular_share']:.1%})")
     for ex in ct["examples"]:
         print("  ", ex["cycle"], ex["weakest_majority"])
+    for phase, v in report["by_phase"].items():
+        print(
+            f"phase {phase}: first-option rate {({j: round(x, 2) for j, x in v['first_option_rate'].items()})},",
+            f"kappa {({k: round(x, 2) for k, x in v['cohen_kappa'].items()})}",
+        )
 
 
 if __name__ == "__main__":

@@ -1,0 +1,17 @@
+{
+  "n_judgments": 12384,
+  "n_pairs": 2064,
+  "phases": [
+    1,
+    2
+  ],
+  "order_effect_log_odds": 0.4223046174434852,
+  "order_effect_ci": [
+    0.39070833810472777,
+    0.4669271607854187
+  ],
+  "first_option_win_prob_at_parity": 0.6040345928440614,
+  "n_boot": 1000,
+  "newton_iterations": 7,
+  "elo_sd": 448.4645829458683
+}

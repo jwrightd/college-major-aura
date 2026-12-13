@@ -1,0 +1,174 @@
+{
+  "n_judgments": 12384,
+  "position_bias": {
+    "haiku": {
+      "n": 4128,
+      "first_option_rate": 0.6644864341085271,
+      "ci95": [
+        0.6499353471541529,
+        0.6787316569246096
+      ],
+      "order_effect_log_odds": 1.2340963741120539
+    },
+    "sonnet": {
+      "n": 4128,
+      "first_option_rate": 0.529796511627907,
+      "ci95": [
+        0.5145499373949284,
+        0.5449876789551272
+      ],
+      "order_effect_log_odds": 0.23124537299019268
+    },
+    "opus": {
+      "n": 4128,
+      "first_option_rate": 0.49273255813953487,
+      "ci95": [
+        0.47749498280180425,
+        0.5079836473567187
+      ],
+      "order_effect_log_odds": -0.058171829600236445
+    },
+    "all": {
+      "n": 12384,
+      "first_option_rate": 0.5623385012919897,
+      "ci95": [
+        0.5535828723844529,
+        0.5710554665494256
+      ],
+      "order_effect_log_odds": 0.4223046174434852
+    }
+  },
+  "order_consistency": {
+    "haiku": 0.6361434108527132,
+    "sonnet": 0.7911821705426356,
+    "opus": 0.8691860465116279,
+    "all": 0.7655038759689923
+  },
+  "judge_agreement": {
+    "pairs": {
+      "haiku-sonnet": {
+        "judgment_agreement": 0.688468992248062,
+        "cohen_kappa": 0.36447891923030795,
+        "rating_spearman": 0.9241393216552097,
+        "rating_kendall": 0.7619303669848099
+      },
+      "haiku-opus": {
+        "judgment_agreement": 0.6509205426356589,
+        "cohen_kappa": 0.30516350322605057,
+        "rating_spearman": 0.9101844426623898,
+        "rating_kendall": 0.7483532732894207
+      },
+      "sonnet-opus": {
+        "judgment_agreement": 0.6819282945736435,
+        "cohen_kappa": 0.36440712549832477,
+        "rating_spearman": 0.9462409204055052,
+        "rating_kendall": 0.802527221400726
+      }
+    },
+    "unanimous_pair_share": 0.3483527131782946,
+    "n_presentations": 4128
+  },
+  "framing_robustness_spearman": {
+    "bare-party": 0.9307354993023721,
+    "bare-consensus": 0.909785798054058,
+    "party-consensus": 0.8309121081346678
+  },
+  "cross_validation": {
+    "folds": 5,
+    "accuracy": 0.7752745478036176,
+    "log_loss": 0.44572972212441003,
+    "brier": 0.149058898439689,
+    "coin_flip_accuracy": 0.5,
+    "coin_flip_log_loss": 0.6931471805599453,
+    "accuracy_ceiling": 0.7958656330749354,
+    "by_phase": {
+      "1": {
+        "accuracy": 0.8601421188630491,
+        "log_loss": 0.30286599066669
+      },
+      "2": {
+        "accuracy": 0.690406976744186,
+        "log_loss": 0.58859345358213
+      }
+    }
+  },
+  "split_half": {
+    "n_splits": 50,
+    "half_spearman": 0.9838136382810077,
+    "spearman_brown": 0.991840785138962
+  },
+  "circular_triads_exploratory": {
+    "triangles": 1391,
+    "circular": 26,
+    "circular_share": 0.018691588785046728,
+    "random_judge_share": 0.25,
+    "examples": [
+      {
+        "cycle": "Pharmacology > Pharmacy, Pharmaceutical Sciences and Administration > Art History and Criticism > Pharmacology",
+        "weakest_majority": 0.67
+      },
+      {
+        "cycle": "Pharmacology > Miscellaneous Fine Arts > Chemistry > Pharmacology",
+        "weakest_majority": 0.67
+      },
+      {
+        "cycle": "Genetics > Oceanography > Studio Arts > Genetics",
+        "weakest_majority": 0.67
+      },
+      {
+        "cycle": "Other Foreign Languages > Theology and Religious Vocations > Physiology > Other Foreign Languages",
+        "weakest_majority": 0.67
+      },
+      {
+        "cycle": "Biological Engineering > Biochemical Sciences > Pharmacology > Biological Engineering",
+        "weakest_majority": 0.67
+      }
+    ]
+  },
+  "by_phase": {
+    "1": {
+      "first_option_rate": {
+        "haiku": 0.6157945736434108,
+        "sonnet": 0.5101744186046512,
+        "opus": 0.49224806201550386
+      },
+      "order_consistency": {
+        "haiku": 0.7335271317829457,
+        "sonnet": 0.8633720930232558,
+        "opus": 0.9166666666666666
+      },
+      "judgment_agreement": {
+        "haiku-sonnet": 0.7974806201550387,
+        "haiku-opus": 0.7785852713178295,
+        "sonnet-opus": 0.8028100775193798
+      },
+      "cohen_kappa": {
+        "haiku-sonnet": 0.5930434290404292,
+        "haiku-opus": 0.5587548463392362,
+        "sonnet-opus": 0.6057445370578959
+      }
+    },
+    "2": {
+      "first_option_rate": {
+        "haiku": 0.7131782945736435,
+        "sonnet": 0.5494186046511628,
+        "opus": 0.4932170542635659
+      },
+      "order_consistency": {
+        "haiku": 0.5387596899224806,
+        "sonnet": 0.7189922480620154,
+        "opus": 0.8217054263565892
+      },
+      "judgment_agreement": {
+        "haiku-sonnet": 0.5794573643410853,
+        "haiku-opus": 0.5232558139534884,
+        "sonnet-opus": 0.561046511627907
+      },
+      "cohen_kappa": {
+        "haiku-sonnet": 0.12191220063049935,
+        "haiku-opus": 0.05199480201347295,
+        "sonnet-opus": 0.12326855779725676
+      }
+    }
+  }
+}

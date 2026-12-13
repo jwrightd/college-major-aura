@@ -1,0 +1,116 @@
+{
+  "source": "Federal Reserve Bank of New York, The Labor Market for Recent College Graduates, outcomes by major, figures for 2024, released 4 February 2026",
+  "n_fed_majors_matched": 72,
+  "n_census_majors_used": 142,
+  "correlation_with_aura_2024": {
+    "log_wage_early": {
+      "label": "Median wage, ages 22-27 (log)",
+      "rho": 0.23473460403087335,
+      "ci95": [
+        -0.017204719780615288,
+        0.46193760064196965
+      ],
+      "p": 0.047171673486065435,
+      "n": 72
+    },
+    "log_wage_mid": {
+      "label": "Median wage, ages 35-45 (log)",
+      "rho": 0.45423394527690225,
+      "ci95": [
+        0.21310383666896576,
+        0.6561796065212944
+      ],
+      "p": 6.126667954795598e-05,
+      "n": 72
+    },
+    "unemployment_rate": {
+      "label": "Unemployment rate, recent graduates",
+      "rho": 0.5185506758536489,
+      "ci95": [
+        0.2901040671263386,
+        0.7071749754947319
+      ],
+      "p": 3.070644393655509e-06,
+      "n": 72
+    },
+    "underemployment_rate": {
+      "label": "Underemployment rate, recent graduates",
+      "rho": 0.014566853173837548,
+      "ci95": [
+        -0.23384101463108362,
+        0.26988109795340465
+      ],
+      "p": 0.9033369827032106,
+      "n": 72
+    },
+    "grad_degree_share": {
+      "label": "Share with a graduate degree",
+      "rho": 0.1375329603189916,
+      "ci95": [
+        -0.09759768300826833,
+        0.36307999683957337
+      ],
+      "p": 0.249293937603707,
+      "n": 72
+    }
+  },
+  "sensitivity_unweighted_group_mean": {
+    "log_wage_early": 0.23118559620414034,
+    "log_wage_mid": 0.45373432661725194,
+    "unemployment_rate": 0.5191938195401747,
+    "underemployment_rate": 0.005659527943919224,
+    "grad_degree_share": 0.129911891439964
+  },
+  "earnings_only": {
+    "wage_early_2024": {
+      "r2": 0.07915155955107367,
+      "elo_per_doubling": 415.1242160981513,
+      "spearman": 0.23473460403087335
+    },
+    "wage_mid_2024": {
+      "r2": 0.2835493041173117,
+      "elo_per_doubling": 767.373369951856,
+      "spearman": 0.45423394527690225
+    },
+    "median_earnings_2010_12": {
+      "r2": 0.07833793547681922,
+      "elo_per_doubling": 411.3697459075582,
+      "spearman": 0.23059356857069124
+    }
+  },
+  "vintage_stability": {
+    "earnings_2010_12_vs_wage_early_2024": 0.8954494627264733,
+    "unemployment_2010_12_vs_2024": 0.22257595131444177,
+    "aura_vs_unemployment_2010_12": 0.34230497138079624
+  },
+  "five_feature_model_2024": {
+    "ridge": {
+      "cv_r2": 0.48028435165644134,
+      "cv_r2_sd": 0.04529894383266089
+    },
+    "random_forest": {
+      "cv_r2": 0.4173449476994796,
+      "cv_r2_sd": 0.06196201546081599
+    },
+    "gradient_boosting": {
+      "cv_r2": 0.38232394006618836,
+      "cv_r2_sd": 0.07213179519057929
+    }
+  },
+  "most_aura_for_the_money": [
+    "Performing Arts",
+    "Architecture",
+    "Anthropology",
+    "Physics",
+    "Fine Arts",
+    "Aerospace Engineering"
+  ],
+  "least_aura_for_the_money": [
+    "Family and Consumer Sciences",
+    "Early Childhood Education",
+    "General Education",
+    "Miscellaneous Education",
+    "Elementary Education",
+    "Construction Services"
+  ]
+}

@@ -1,0 +1,73 @@
+nyfed_major,elo,elo_unweighted,median_wage_early,median_wage_mid,unemployment_rate,underemployment_rate,grad_degree_share,median_earnings_2010_12,unemployment_2010_12,elo_expected_from_wage,aura_surplus,n_census_majors,census_majors
+Aerospace Engineering,2451.81,2451.81,85000,130000,2.18,14.71,45.52,60000.0,6.52,1778.45,673.36,1,Aerospace Engineering
+Physics,2341.77,2341.77,67000,105000,6.63,29.11,67.26,45000.0,4.82,1635.94,705.84,1,Physics
+Architecture,2325.66,2325.66,60000,91000,6.84,25.67,40.84,40000.0,11.33,1569.85,755.81,1,Architecture
+Performing Arts,2229.79,2219.96,44000,75000,6.95,63.95,38.37,29334.69,7.66,1384.1,845.69,2,Music; Drama and Theater Arts
+Philosophy,2121.49,2121.49,52000,80000,5.12,47.12,56.85,32200.0,9.61,1484.15,637.34,1,Philosophy and Religious Studies
+Anthropology,2116.81,2116.81,45000,65000,7.92,55.33,48.2,28000.0,10.28,1397.56,719.25,1,Anthropology and Archeology
+International Affairs,2108.55,2108.55,64000,90000,6.1,45.16,46.31,40100.0,9.68,1608.5,500.05,1,International Relations
+Fine Arts,2087.88,1981.27,45000,72000,7.66,58.87,22.48,30918.59,8.53,1397.56,690.33,3,Fine Arts; Studio Arts; Miscellaneous Fine Arts
+Computer Science,2016.66,2016.66,87000,120000,6.99,19.13,32.69,53000.0,6.32,1792.38,224.28,1,Computer Science
+Computer Engineering,1960.94,1960.94,90000,131000,7.78,15.84,39.43,60000.0,6.54,1812.68,148.25,1,Computer Engineering
+Journalism,1916.62,1916.62,49000,87000,2.32,43.26,26.28,35000.0,6.92,1448.56,468.06,1,Journalism
+Mathematics,1898.23,1787.01,70000,100000,5.77,26.22,51.34,45000.0,5.28,1662.17,236.06,3,Mathematics; Statistics and Decision Science; Applied Mathematics
+Electrical Engineering,1879.77,1879.77,82000,123000,3.16,21.11,47.67,60000.0,5.92,1756.93,122.84,1,Electrical Engineering
+Political Science,1870.61,1870.61,52000,100000,4.48,48.66,52.74,38000.0,10.12,1484.15,386.46,1,Political Science and Government
+Chemical Engineering,1861.68,1861.68,85000,135000,4.71,17.86,48.11,65000.0,6.11,1778.45,83.23,1,Chemical Engineering
+Miscellaneous Engineering,1855.63,1860.65,75000,105000,3.69,26.42,46.3,59110.33,7.58,1703.49,152.14,13,"Biomedical Engineering; Miscellaneous Engineering; Biological Engineering; Engineering Mechanics, Physics and Science; Environmental Engineering; Materials Engineering and Materials Science; Architectural Engineering; Nuclear Engineering; Petroleum Engineering; Naval Architecture and Marine Engineering; Metallurgical Engineering; Mining and Mineral Engineering; Geological and Geophysical Engineering"
+Chemistry,1852.45,1852.45,50000,86000,4.33,42.83,67.48,39000.0,5.4,1460.66,391.8,1,Chemistry
+Commercial Art & Graphic Design,1851.21,1851.21,50000,80000,5.74,37.14,13.0,35000.0,9.68,1460.66,390.55,1,Commercial Art and Graphic Design
+Art History,1850.7,1850.7,45000,91000,6.69,45.26,47.79,31000.0,6.03,1397.56,453.14,1,Art History and Criticism
+Foreign Language,1849.42,1843.7,48000,77000,1.58,54.02,53.14,32824.12,8.65,1436.21,413.21,3,"French, German, Latin and Other Common Foreign Language Studies; Linguistics and Comparative Language and Literature; Other Foreign Languages"
+Mechanical Engineering,1848.91,1848.92,80000,120000,4.36,20.09,39.06,60000.0,5.73,1742.14,106.77,1,Mechanical Engineering
+Biochemistry,1829.66,1829.66,52000,100000,2.68,42.02,71.94,37400.0,8.05,1484.15,345.51,1,Biochemical Sciences
+Earth Sciences,1824.66,1871.6,50000,75000,3.84,31.36,45.56,36988.51,5.69,1460.66,364.01,4,Geology and Earth Science; Atmospheric Sciences and Meteorology; Oceanography; Geosciences
+Economics,1792.84,1792.84,72000,115000,3.52,33.09,41.6,47000.0,9.91,1679.04,113.8,1,Economics
+Mass Media,1778.37,1778.37,50000,80000,5.16,52.12,19.33,33000.0,8.98,1460.66,317.71,1,Mass Media
+Miscellaneous Biological Science,1738.36,1736.79,46000,80000,4.4,46.85,59.49,34483.07,5.75,1410.72,327.64,8,Physiology; Microbiology; Neuroscience; Miscellaneous Biology; Ecology; Zoology; Genetics; Botany
+Advertising and Public Relations,1732.55,1732.55,60000,92000,5.68,38.08,22.82,35000.0,6.8,1569.85,162.7,1,Advertising and Public Relations
+Psychology,1731.69,1527.55,45000,72000,4.99,48.29,51.86,31363.53,8.31,1397.56,334.14,7,Psychology; Miscellaneous Psychology; Counseling Psychology; Industrial and Organizational Psychology; Educational Psychology; Clinical Psychology; Social Psychology
+History,1730.41,1684.49,47500,80000,4.31,50.08,51.39,34127.38,9.46,1429.94,300.47,2,History; United States History
+Finance,1722.79,1722.79,70000,112000,2.76,27.76,31.48,47000.0,6.07,1662.17,60.63,1,Finance
+English Language,1714.13,1582.64,48000,76000,6.14,48.54,46.2,31556.4,8.72,1436.21,277.92,2,English Language and Literature; Composition and Rhetoric
+Pharmacy,1682.2,1682.2,40000,85000,5.62,30.54,67.37,40000.0,5.55,1327.02,355.18,1,"Pharmacy, Pharmaceutical Sciences and Administration"
+Theology and Religion,1648.88,1648.88,41600,66000,3.12,47.46,46.42,29000.0,6.26,1350.51,298.37,1,Theology and Religious Vocations
+Biology,1647.24,1647.24,45000,83000,4.29,51.13,63.98,33400.0,7.07,1397.56,249.69,1,Biology
+Public Policy and Law,1609.83,1371.98,55000,80000,2.24,45.53,46.96,39970.48,10.09,1517.74,92.09,4,Pre-Law and Legal Studies; Public Policy; Public Administration; Court Reporting
+Ethnic Studies,1578.5,1578.5,52000,90000,4.86,49.55,51.21,35000.0,6.34,1484.15,94.36,1,"Area, Ethnic and Civilization Studies"
+Criminal Justice,1529.03,1529.03,50000,80000,3.56,65.79,24.61,35000.0,8.25,1460.66,68.37,1,Criminal Justice and Fire Protection
+Civil Engineering,1524.89,1524.89,75000,115000,2.26,15.57,37.14,50000.0,7.06,1703.49,-178.6,1,Civil Engineering
+General Engineering,1510.94,1510.94,75000,105000,4.54,31.1,37.06,56000.0,5.98,1703.49,-192.55,1,General Engineering
+Information Systems & Management,1510.85,1499.81,67000,100000,5.98,25.64,27.85,43040.65,9.51,1635.94,-125.09,4,"Computer and Information Systems; Information Sciences; Computer Administration, Management and Security; Computer Networking and Telecommunications"
+Environmental Studies,1510.11,1528.31,50000,80000,6.31,50.52,31.95,35359.42,7.63,1460.66,49.45,3,Environmental Science; Natural Resources Management; Forestry
+Communications,1483.77,1483.77,52000,88000,3.86,53.03,24.65,35000.0,7.52,1484.15,-0.38,1,Communications
+Nursing,1475.79,1475.79,70000,87000,2.15,12.78,30.29,48000.0,4.49,1662.17,-186.38,1,Nursing
+Industrial Engineering,1469.02,1469.02,83000,100000,4.15,31.73,40.61,57000.0,4.29,1764.19,-295.17,1,Industrial and Manufacturing Engineering
+Marketing,1465.79,1465.79,60000,100000,4.4,49.34,19.66,38000.0,6.12,1569.85,-104.05,1,Marketing and Marketing Research
+Sociology,1449.69,1449.69,49900,79000,4.59,52.03,39.14,33000.0,8.5,1459.46,-9.77,1,Sociology
+Liberal Arts,1448.71,1490.45,45000,75000,3.84,54.6,30.9,31829.48,7.74,1397.56,51.16,2,Liberal Arts; Humanities
+Geography,1385.86,1385.86,50000,88000,1.6,43.01,34.71,38000.0,11.35,1460.66,-74.8,1,Geography
+Animal and Plant Sciences,1351.92,1210.89,46600,79000,2.54,53.54,36.59,30615.25,4.83,1418.48,-66.56,3,Animal Sciences; Plant Science and Agronomy; Soil Science
+Miscellaneous Physical Sciences,1332.58,1502.22,60000,81000,2.52,22.54,54.03,35113.09,5.53,1569.85,-237.27,2,Multi-Disciplinary or General Science; Physical Sciences
+Miscellaneous Technologies,1272.94,1416.16,54000,96000,3.6,49.03,19.52,35248.96,9.31,1506.75,-233.8,4,"Communication Technologies; Transportation Sciences and Technologies; Electrical, Mechanical and Precision Technologies and Production; Military Technologies"
+Treatment Therapy,1227.03,1227.03,50000,70000,2.62,39.07,53.36,33000.0,5.98,1460.66,-233.62,1,Treatment Therapy Professions
+Business Management,1167.01,1023.87,56000,82000,3.79,52.6,25.27,37861.76,7.13,1528.53,-361.52,2,Business Management and Administration; Human Resources and Personnel Management
+Interdisciplinary Studies,1159.75,1159.75,52000,80000,3.94,45.23,40.36,35000.0,7.09,1484.15,-324.4,1,Multi/Interdisciplinary Studies
+Leisure and Hospitality,1125.58,1148.32,45000,75000,2.73,58.15,36.15,32258.69,5.4,1397.56,-271.98,2,"Physical Fitness, Parks, Recreation and Leisure; Hospitality Management"
+Health Services,1118.53,1101.49,50000,67000,3.82,45.13,52.94,33843.73,8.79,1460.66,-342.12,5,General Medical and Health Services; Community and Public Health; Health and Medical Administrative Services; Miscellaneous Health Medical Professions; Health and Medical Preparatory Programs
+Engineering Technologies,1112.87,1096.04,65000,104000,1.74,44.36,27.94,46066.67,6.21,1617.79,-504.91,5,Electrical Engineering Technology; Miscellaneous Engineering Technologies; Mechanical Engineering Related Technologies; Industrial Production Technologies; Engineering Technologies
+Nutrition Sciences,1108.14,1108.14,50000,70000,4.54,48.29,50.56,35000.0,6.87,1460.66,-352.51,1,Nutrition Sciences
+Social Services,1101.95,980.76,43000,60000,1.94,30.14,53.78,30000.0,6.42,1370.33,-268.38,2,Social Work; Human Services and Community Organization
+General Social Sciences,1097.12,1069.95,45200,75000,2.26,38.01,39.33,33620.93,9.73,1400.21,-303.09,2,General Social Sciences; Miscellaneous Social Sciences
+Medical Technicians,1058.6,1058.6,62000,80000,6.24,47.03,24.72,45000.0,3.7,1589.49,-530.88,1,Medical Technologies Technicians
+Accounting,1014.61,1014.61,68000,97000,2.55,21.16,33.67,45000.0,6.97,1644.81,-630.2,1,Accounting
+General Business,1006.1,1006.1,60000,90000,4.31,50.41,25.27,40000.0,7.29,1569.85,-563.75,1,General Business
+Construction Services,999.4,999.4,75000,120000,2.18,17.93,12.21,50000.0,6.0,1703.49,-704.09,1,Construction Services
+Agriculture,896.18,881.03,56000,80000,1.4,57.1,22.52,39427.01,4.18,1528.53,-632.35,4,Agriculture Production and Management; General Agriculture; Agricultural Economics; Miscellaneous Agriculture
+Special Education,892.96,892.96,46000,56000,0.74,16.04,61.09,35000.0,4.15,1410.72,-517.76,1,Special Needs Education
+Secondary Education,850.85,850.85,45300,62000,2.12,21.68,52.73,32500.0,5.22,1401.54,-550.68,1,Secondary Teacher Education
+Elementary Education,675.79,675.79,45000,55000,1.18,16.21,50.6,32000.0,4.66,1397.56,-721.77,1,Elementary Education
+Miscellaneous Education,600.2,671.04,48000,60000,1.09,24.54,59.92,31627.47,4.64,1436.21,-836.01,4,Teacher Education: Multiple Levels; Miscellaneous Education; School Student Counseling; Educational Administration and Supervision
+General Education,548.39,548.39,45000,56000,2.63,28.07,51.68,34000.0,5.74,1397.56,-849.16,1,General Education
+Early Childhood Education,538.66,538.66,45000,52000,6.59,22.28,43.76,28000.0,4.01,1397.56,-858.9,1,Early Childhood Education
+Family and Consumer Sciences,531.03,531.03,48000,65000,4.29,45.61,35.7,30000.0,6.71,1436.21,-905.18,1,Family and Consumer Sciences

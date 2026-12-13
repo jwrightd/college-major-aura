@@ -1,0 +1,47 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "n_majors": 173,
+  "spearman_with_elo": 0.2612628690359754,
+  "spearman_ci95": [
+    0.11302859192178512,
+    0.40279979416690004
+  ],
+  "p_value": 0.0005166618111589357,
+  "spearman_by_template": {
+    "{}": 0.28740422099744595,
+    "I am majoring in {}.": 0.2181605796107189,
+    "a student who studies {}": 0.22744297296169774
+  },
+  "spearman_by_judge": {
+    "haiku": 0.225426572907927,
+    "sonnet": 0.260083159119459,
+    "opus": 0.2854480811751673,
+    "bare": 0.2706611474475157,
+    "party": 0.3019037597749049,
+    "consensus": 0.1881787967422392
+  },
+  "high_anchors": [
+    "effortlessly cool",
+    "mysterious",
+    "magnetic",
+    "charismatic",
+    "captivating",
+    "iconic",
+    "legendary",
+    "enigmatic",
+    "impressive",
+    "intriguing"
+  ],
+  "low_anchors": [
+    "boring",
+    "forgettable",
+    "awkward",
+    "try-hard",
+    "corny",
+    "bland",
+    "ordinary",
+    "dull",
+    "cringe",
+    "unremarkable"
+  ]
+}

@@ -1,0 +1,174 @@
+code,major,category,elo,rank,projection,projection_rank,rank_gap
+6003,Visual and Performing Arts,Arts,2066.946,16,0.1681,1,15
+4901,Theology and Religious Vocations,Humanities & Liberal Arts,1648.88,71,0.1627,2,69
+5502,Anthropology and Archeology,Humanities & Liberal Arts,2116.81,12,0.1595,3,9
+2201,Cosmetology Services and Culinary Arts,Industrial Arts & Consumer Services,1600.402,81,0.1486,4,77
+2106,"Computer Administration, Management and Security",Computers & Mathematics,1651.992,70,0.1361,5,65
+5001,Astronomy and Astrophysics,Physical Sciences,2660.629,1,0.1359,6,-5
+1401,Architecture,Engineering,2325.657,6,0.1328,7,-1
+5002,Atmospheric Sciences and Meteorology,Physical Sciences,1958.083,25,0.1303,8,17
+6004,Commercial Art and Graphic Design,Arts,1851.206,40,0.1276,9,31
+2403,Architectural Engineering,Engineering,1816.64,48,0.1204,10,38
+5005,Geosciences,Physical Sciences,1732.373,62,0.12,11,51
+6206,Marketing and Marketing Research,Business,1465.794,98,0.1185,12,86
+4801,Philosophy and Religious Studies,Humanities & Liberal Arts,2121.489,11,0.1158,13,-2
+3801,Military Technologies,Industrial Arts & Consumer Services,1949.212,26,0.1132,14,12
+5000,Physical Sciences,Physical Sciences,1679.901,68,0.112,15,53
+2301,Educational Administration and Supervision,Education,667.222,168,0.1049,16,152
+6402,History,Humanities & Liberal Arts,1732.448,61,0.1048,17,44
+3501,Library Science,Education,1055.564,142,0.1037,18,124
+5004,Geology and Earth Science,Physical Sciences,1741.496,58,0.099,19,39
+2504,Mechanical Engineering Related Technologies,Engineering,1146.125,133,0.0986,20,113
+2502,Electrical Engineering Technology,Engineering,1223.775,122,0.0979,21,101
+2314,Art and Music Education,Education,1238.352,119,0.0976,23,96
+5202,Clinical Psychology,Psychology & Social Work,1918.326,29,0.0976,22,7
+5301,Criminal Justice and Fire Protection,Law & Public Policy,1529.027,88,0.0965,24,64
+6006,Art History and Criticism,Humanities & Liberal Arts,1850.698,41,0.0956,25,16
+3608,Physiology,Biology & Life Science,1600.437,80,0.0955,26,54
+6209,Human Resources and Personnel Management,Business,857.775,156,0.0953,27,129
+6005,"Film, Video and Photographic Arts",Arts,2400.46,3,0.0938,28,-25
+5007,Physics,Physical Sciences,2341.772,5,0.0938,29,-24
+5701,"Electrical, Mechanical and Precision Technologies and Production",Industrial Arts & Consumer Services,1162.452,129,0.0935,30,99
+2408,Electrical Engineering,Engineering,1879.767,35,0.0931,31,4
+6203,Business Management and Administration,Business,1189.969,127,0.0925,32,95
+5901,Transportation Sciences and Technologies,Industrial Arts & Consumer Services,1253.052,117,0.0915,33,84
+6099,Miscellaneous Fine Arts,Arts,1848.511,43,0.0913,34,9
+6007,Studio Arts,Arts,1969.731,22,0.0905,35,-13
+5403,Human Services and Community Organization,Psychology & Social Work,808.141,161,0.0891,36,125
+2001,Communication Technologies,Computers & Mathematics,1299.921,115,0.0855,37,78
+2312,Teacher Education: Multiple Levels,Education,629.741,169,0.0844,38,131
+6002,Music,Arts,2278.671,7,0.0841,39,-32
+6105,Medical Technologies Technicians,Health,1058.604,141,0.084,40,101
+3701,Applied Mathematics,Computers & Mathematics,1844.664,46,0.0839,41,5
+2416,Mining and Mineral Engineering,Engineering,1641.265,74,0.0837,43,31
+5401,Public Administration,Law & Public Policy,1146.744,132,0.0837,42,90
+2100,Computer and Information Systems,Computers & Mathematics,1524.689,90,0.0833,45,45
+5404,Social Work,Psychology & Social Work,1153.378,131,0.0833,44,87
+2500,Engineering Technologies,Engineering,1213.28,123,0.0832,46,77
+3602,Botany,Biology & Life Science,1433.662,103,0.0804,47,56
+1303,Natural Resources Management,Agriculture & Natural Resources,1410.801,105,0.08,48,57
+2411,Geological and Geophysical Engineering,Engineering,1813.295,49,0.08,49,0
+3604,Ecology,Biology & Life Science,1659.276,69,0.0787,50,19
+2414,Mechanical Engineering,Engineering,1848.915,42,0.0782,51,-9
+2309,Secondary Teacher Education,Education,850.854,160,0.0773,52,108
+2417,Naval Architecture and Marine Engineering,Engineering,2064.332,17,0.0769,53,-36
+2599,Miscellaneous Engineering Technologies,Engineering,1045.548,143,0.0763,54,89
+3607,Pharmacology,Biology & Life Science,1756.298,54,0.0762,55,-1
+1302,Forestry,Agriculture & Natural Resources,1627.672,77,0.0756,56,21
+6211,Hospitality Management,Business,1195.453,126,0.0752,57,69
+3611,Neuroscience,Biology & Life Science,2263.23,8,0.074,58,-50
+4000,Multi/Interdisciplinary Studies,Interdisciplinary,1159.75,130,0.0738,59,71
+4002,Nutrition Sciences,Health,1108.142,137,0.0731,60,77
+5200,Psychology,Psychology & Social Work,1749.321,56,0.0729,61,-5
+5006,Oceanography,Physical Sciences,2054.453,19,0.0728,62,-43
+5201,Educational Psychology,Psychology & Social Work,1110.627,136,0.0727,63,73
+2310,Special Needs Education,Education,892.962,154,0.0719,64,90
+2404,Biomedical Engineering,Engineering,2015.524,21,0.0717,65,-44
+6000,Fine Arts,Arts,2125.571,10,0.0716,66,-56
+6104,Medical Assisting Services,Health,733.513,165,0.0713,67,98
+5601,Construction Services,Industrial Arts & Consumer Services,999.4,147,0.0712,68,79
+6403,United States History,Humanities & Liberal Arts,1636.525,75,0.0711,69,6
+1103,Animal Sciences,Agriculture & Natural Resources,1439.826,101,0.07,71,30
+6212,Management Information Systems and Statistics,Business,1349.447,111,0.07,70,41
+4005,Mathematics and Computer Science,Computers & Mathematics,1896.549,33,0.0697,72,-39
+6108,"Pharmacy, Pharmaceutical Sciences and Administration",Health,1682.196,67,0.0692,73,-6
+3700,Mathematics,Computers & Mathematics,1928.696,27,0.069,74,-47
+2602,"French, German, Latin and Other Common Foreign Language Studies",Humanities & Liberal Arts,1846.987,44,0.0688,75,-31
+2107,Computer Networking and Telecommunications,Computers & Mathematics,1342.058,112,0.0686,76,36
+1904,Advertising and Public Relations,Communications & Journalism,1732.55,60,0.0685,77,-17
+5504,Geography,Social Science,1385.858,108,0.0675,79,29
+5008,Materials Science,Engineering,1734.079,59,0.0675,78,-19
+5503,Criminology,Social Science,1920.224,28,0.0662,80,-52
+2311,Social Science or History Teacher Education,Education,914.329,153,0.0641,81,72
+3302,Composition and Rhetoric,Humanities & Liberal Arts,1422.786,104,0.0636,82,22
+2603,Other Foreign Languages,Humanities & Liberal Arts,1782.375,51,0.0634,83,-32
+2407,Computer Engineering,Engineering,1960.935,24,0.0629,84,-60
+6210,International Business,Business,1625.906,78,0.0619,85,-7
+3301,English Language and Literature,Humanities & Liberal Arts,1742.497,57,0.061,86,-29
+2409,"Engineering Mechanics, Physics and Science",Engineering,2105.807,14,0.0608,87,-73
+2401,Aerospace Engineering,Engineering,2451.813,2,0.0599,88,-86
+4101,"Physical Fitness, Parks, Recreation and Leisure",Industrial Arts & Consumer Services,1101.191,138,0.0599,89,49
+6299,Miscellaneous Business & Medical Administration,Business,702.602,166,0.0593,90,76
+5299,Miscellaneous Psychology,Psychology & Social Work,1382.311,109,0.0564,92,17
+1106,Soil Science,Agriculture & Natural Resources,1070.671,139,0.0564,91,48
+3609,Zoology,Biology & Life Science,1888.727,34,0.0562,93,-59
+2102,Computer Science,Computers & Mathematics,2016.658,20,0.056,94,-74
+5205,Industrial and Organizational Psychology,Psychology & Social Work,1509.023,92,0.056,95,-3
+3402,Humanities,Humanities & Liberal Arts,1540.768,87,0.0542,96,-9
+2402,Biological Engineering,Engineering,1846.414,45,0.0539,97,-52
+1104,Food Science,Agriculture & Natural Resources,1320.805,114,0.0537,98,16
+2305,Mathematics Teacher Education,Education,958.834,149,0.0528,99,50
+3601,Biochemical Sciences,Biology & Life Science,1829.658,47,0.0527,100,-53
+5506,Political Science and Government,Social Science,1870.608,36,0.0522,101,-65
+2418,Nuclear Engineering,Engineering,2341.974,4,0.0516,102,-98
+1301,Environmental Science,Biology & Life Science,1546.457,86,0.0514,103,-17
+6001,Drama and Theater Arts,Arts,2161.259,9,0.0508,104,-95
+2413,Materials Engineering and Materials Science,Engineering,1762.347,53,0.0507,105,-52
+4007,Interdisciplinary Social Sciences,Social Science,1185.454,128,0.0505,106,22
+2410,Environmental Engineering,Engineering,1645.37,73,0.0503,107,-34
+1501,"Area, Ethnic and Civilization Studies",Humanities & Liberal Arts,1578.504,83,0.0499,108,-25
+5102,"Nuclear, Industrial Radiology and Biological Technologies",Physical Sciences,1689.682,66,0.0497,109,-43
+2499,Miscellaneous Engineering,Engineering,1471.508,96,0.0494,110,-14
+6201,Accounting,Business,1014.611,145,0.0484,111,34
+2105,Information Sciences,Computers & Mathematics,1480.5,94,0.0472,112,-18
+5203,Counseling Psychology,Psychology & Social Work,1406.804,106,0.0471,113,-7
+5599,Miscellaneous Social Sciences,Social Science,1024.27,144,0.0451,114,30
+3605,Genetics,Biology & Life Science,2061.872,18,0.044,115,-97
+5505,International Relations,Social Science,2108.554,13,0.0439,116,-103
+2303,School Student Counseling,Education,854.886,157,0.0433,117,40
+5206,Social Psychology,Psychology & Social Work,1616.41,79,0.0431,118,-39
+3201,Court Reporting,Law & Public Policy,853.233,158,0.043,119,39
+2415,Metallurgical Engineering,Engineering,1756.189,55,0.0404,120,-65
+3202,Pre-Law and Legal Studies,Law & Public Policy,1857.701,38,0.0401,121,-83
+2419,Petroleum Engineering,Engineering,1907.798,31,0.0399,122,-91
+2406,Civil Engineering,Engineering,1524.888,89,0.0399,123,-34
+6107,Nursing,Health,1475.791,95,0.0397,124,-29
+2306,Physical and Health Education Teaching,Education,775.732,163,0.0394,125,38
+5003,Chemistry,Physical Sciences,1852.454,39,0.0393,126,-87
+1901,Communications,Communications & Journalism,1483.766,93,0.038,127,-34
+5098,Multi-Disciplinary or General Science,Physical Sciences,1324.544,113,0.0374,128,-15
+6106,Health and Medical Preparatory Programs,Health,1246.71,118,0.0359,129,-11
+3600,Biology,Biology & Life Science,1647.242,72,0.0356,130,-58
+2501,Engineering and Industrial Management,Engineering,1386.425,107,0.035,131,-24
+6103,Health and Medical Administrative Services,Health,761.637,164,0.035,132,32
+1902,Journalism,Communications & Journalism,1916.616,30,0.0341,133,-103
+6202,Actuarial Science,Business,1555.593,84,0.0338,134,-50
+3699,Miscellaneous Biology,Biology & Life Science,1292.541,116,0.0336,135,-19
+6199,Miscellaneous Health Medical Professions,Health,1061.272,140,0.0328,136,4
+1903,Mass Media,Communications & Journalism,1778.368,52,0.0324,137,-85
+2101,Computer Programming and Data Processing,Computers & Mathematics,1546.975,85,0.0321,138,-53
+4006,Cognitive Science and Biopsychology,Biology & Life Science,2085.929,15,0.0302,139,-124
+6109,Treatment Therapy Professions,Health,1227.033,121,0.0297,140,-19
+3401,Liberal Arts,Humanities & Liberal Arts,1440.131,100,0.0295,141,-41
+3603,Molecular Biology,Biology & Life Science,1969.571,23,0.0285,142,-119
+2399,Miscellaneous Education,Education,532.327,172,0.0275,143,29
+6207,Finance,Business,1722.794,63,0.0262,145,-82
+1199,Miscellaneous Agriculture,Agriculture & Natural Resources,794.585,162,0.0262,144,18
+2307,Early Childhood Education,Education,538.661,171,0.0257,146,25
+2308,Science and Computer Teacher Education,Education,921.053,152,0.0235,147,5
+5500,General Social Sciences,Social Science,1115.63,135,0.0232,148,-13
+2400,General Engineering,Engineering,1510.943,91,0.0219,149,-58
+4001,Intercultural and International Studies,Humanities & Liberal Arts,1717.005,64,0.0214,150,-86
+1105,Plant Science and Agronomy,Agriculture & Natural Resources,1122.177,134,0.0213,152,-18
+1101,Agriculture Production and Management,Agriculture & Natural Resources,921.26,151,0.0213,151,0
+2412,Industrial and Manufacturing Engineering,Engineering,1469.017,97,0.0178,153,-56
+2503,Industrial Production Technologies,Engineering,851.471,159,0.0164,154,5
+6204,"Operations, Logistics and E-Commerce",Business,975.715,148,0.0135,155,-7
+6200,General Business,Business,1006.095,146,0.0126,156,-10
+2601,Linguistics and Comparative Language and Literature,Humanities & Liberal Arts,1901.743,32,0.0111,157,-125
+2405,Chemical Engineering,Engineering,1861.678,37,0.0097,158,-121
+2304,Elementary Education,Education,675.789,167,0.0073,159,8
+3606,Microbiology,Biology & Life Science,1694.543,65,0.0061,160,-95
+6100,General Medical and Health Services,Health,1236.431,120,0.0059,161,-41
+3702,Statistics and Decision Science,Computers & Mathematics,1587.656,82,0.0029,162,-80
+2313,Language and Drama Education,Education,1357.354,110,0.002,163,-53
+5402,Public Policy,Law & Public Policy,1630.248,76,-0.0006,164,-88
+1100,General Agriculture,Agriculture & Natural Resources,865.413,155,-0.0024,165,-10
+6205,Business Economics,Business,1434.288,102,-0.0051,166,-64
+6102,Communication Disorders Sciences and Services,Health,1200.913,125,-0.0059,167,-42
+6110,Community and Public Health,Health,1201.401,124,-0.0073,168,-44
+2901,Family and Consumer Sciences,Industrial Arts & Consumer Services,531.029,173,-0.0106,169,4
+2300,General Education,Education,548.394,170,-0.0113,170,0
+5507,Sociology,Social Science,1449.69,99,-0.0161,171,-72
+1102,Agricultural Economics,Agriculture & Natural Resources,942.872,150,-0.0274,172,-22
+5501,Economics,Social Science,1792.839,50,-0.0323,173,-123

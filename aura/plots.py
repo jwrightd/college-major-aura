@@ -453,6 +453,74 @@ def fig_elo_race(matches: pd.DataFrame, r: pd.DataFrame):
     return fig
 
 
+def label_picks(d: pd.DataFrame, x: str, name: str, k_y: int = 2, k_x: int = 2) -> pd.DataFrame:
+    """Rows to label in a panel: highest and lowest aura, and the extremes of x."""
+    return pd.concat([d.nlargest(k_y, "elo"), d.nsmallest(k_y, "elo"), d.nlargest(k_x, x), d.nsmallest(1, x)]).drop_duplicates(name)
+
+
+def panel_scatter(ax, d: pd.DataFrame, x: str, name: str, rho: dict, title: str, k_x: int = 2) -> None:
+    pick = label_picks(d, x, name, k_x=k_x)
+    rest = d[~d[name].isin(pick[name])]
+    dots(ax, rest[x], rest["elo"], MUTED, size=30, ring=0.8, z=2)
+    dots(ax, pick[x], pick["elo"], BLUE, size=46, z=4)
+    ax.grid(True)
+    ax.set_title(title, loc="left", fontsize=10.5, color=INK2, pad=8)
+    pad = 0.06 * (d[x].max() - d[x].min())
+    ax.set_xlim(d[x].min() - pad, d[x].max() + pad)
+    span = d["elo"].max() - d["elo"].min()
+    ax.set_ylim(d["elo"].min() - 0.07 * span, d["elo"].max() + 0.24 * span)  # headroom for the note
+    note = ax.text(
+        0.03, 0.97, f"Rank correlation {rho['rho']:+.2f}\n95% interval {rho['ci95'][0]:+.2f} to {rho['ci95'][1]:+.2f}",
+        transform=ax.transAxes, ha="left", va="top", fontsize=9, color=INK, linespacing=1.4,
+    )  # fmt: skip
+    place_labels(ax, pick[x].to_numpy(float), pick["elo"].to_numpy(), pick[name].tolist(), fontsize=8.2, avoid=[note])
+
+
+def fig_humans(yv: pd.DataFrame, poll: dict):
+    fig, axes = plt.subplots(1, 3, figsize=(12.8, 5.2), sharey=True, layout="constrained")
+    g = poll["by_gender_exploratory"]
+    panels = (
+        ("interest_very", poll["correlation_with_aura"]["interest_very"], "All adults"),
+        ("interest_top_men", g["men"], "Men"),
+        ("interest_top_women", g["women"], "Women"),
+    )
+    for ax, (col, rho, title) in zip(axes, panels):
+        panel_scatter(ax, yv, col, "yougov_major", rho, title, k_x=3)
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _: f"{v:.0f}%"))
+    axes[0].set_ylabel("Aura rating from the models (Elo scale)")
+    axes[1].set_xlabel('Share who would find the major "very interesting" to study (YouGov, December 2022)')
+    header(
+        fig,
+        "The models' aura ranking does not match what people find interesting",
+        "39 majors rated by 2,000 US adults. Across all adults there is no relationship. Split by gender, the models lean\ntowards what men find interesting and away from what women do. The poll did not ask about aura itself.",
+        lines=2,
+    )
+    return fig
+
+
+def fig_jobs_2024(nv: pd.DataFrame, fed: dict):
+    fig, axes = plt.subplots(1, 3, figsize=(12.8, 5.2), sharey=True, layout="constrained")
+    c = fed["correlation_with_aura_2024"]
+    nv = nv.assign(wage_early_k=nv["median_wage_early"] / 1000, wage_mid_k=nv["median_wage_mid"] / 1000)
+    panels = (
+        ("wage_early_k", c["log_wage_early"], "Starting pay (median wage, ages 22-27)", "${:.0f}K"),
+        ("wage_mid_k", c["log_wage_mid"], "Mid-career pay (median wage, ages 35-45)", "${:.0f}K"),
+        ("unemployment_rate", c["unemployment_rate"], "Unemployment rate, recent graduates", "{:.0f}%"),
+    )
+    for ax, (col, rho, title, fmt) in zip(axes, panels):
+        panel_scatter(ax, nv, col, "nyfed_major", rho, title)
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda v, _, fmt=fmt: fmt.format(v)))
+    axes[0].set_ylabel("Aura rating (Elo scale)")
+    axes[1].set_xlabel("72 majors, New York Fed outcomes by major, figures for 2024")
+    header(
+        fig,
+        "With 2024 data: starting pay still barely matters, and riskier majors have more aura",
+        "Aura tracks what a major pays at 35 to 45 more than what it pays at graduation. Majors with the lowest\nunemployment, such as most teaching degrees, tend to rank low.",
+        lines=2,
+    )
+    return fig
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--preview", type=Path, default=None, help="also write low-resolution copies here")
@@ -472,6 +540,8 @@ def main() -> None:
         "07_judges": lambda: fig_judges(diag, r),
         "08_calibration": lambda: fig_calibration(pd.read_csv(RESULTS / "calibration.csv"), diag),
         "09_elo_race": lambda: fig_elo_race(load_matches(), r),
+        "10_people_vs_models": lambda: fig_humans(pd.read_csv(RESULTS / "yougov_vs_aura.csv"), json.loads((RESULTS / "yougov.json").read_text())),
+        "11_jobs_2024": lambda: fig_jobs_2024(pd.read_csv(RESULTS / "nyfed_vs_aura.csv"), json.loads((RESULTS / "nyfed.json").read_text())),
     }
     only = {s for s in args.only.split(",") if s}
     FIGURES.mkdir(exist_ok=True)

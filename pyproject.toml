@@ -14,6 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest"]
+embed = ["sentence-transformers"]
 
 [build-system]
 requires = ["setuptools>=68"]

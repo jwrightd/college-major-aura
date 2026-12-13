@@ -1,0 +1,25 @@
+[project]
+name = "aura"
+version = "0.1.0"
+description = "Pairwise-tournament aura ratings for college majors"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["aura"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

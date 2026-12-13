@@ -1,0 +1,40 @@
+yougov_major,elo,elo_unweighted,aura_rank,interest_very,earn_above,rounded_more,would_consider,interest_top_age_18_29,interest_top_men,interest_top_women,interest_rank,rank_gap,elo_bare,elo_party,elo_consensus,n_census_majors,census_majors
+Physics,2341.8,2341.8,1,24,40,26,8,29,30,18,18,17,2485.6,2381.4,2562.8,1,Physics
+Architecture,2325.7,2325.7,2,24,47,29,9,23,27,21,18,16,2265.0,2583.8,2493.2,1,Architecture
+Performing arts,2229.8,2220.0,3,19,16,21,7,22,18,21,33,30,2265.9,2593.5,2144.1,2,Music; Drama and Theater Arts
+Philosophy,2121.5,2121.5,4,20,14,29,7,24,22,19,31,27,2140.9,2478.2,2065.1,1,Philosophy and Religious Studies
+Anthropology,2116.8,2116.8,5,24,15,23,8,17,25,23,18,13,2055.4,2427.5,2167.7,1,Anthropology and Archeology
+International relations,2108.6,2108.6,6,25,26,34,10,27,28,21,14,8,2113.5,2241.6,2273.0,1,International Relations
+Computer science,2016.7,2016.7,7,28,56,23,20,31,37,20,4,-3,1983.5,1821.1,2536.0,1,Computer Science
+Art,1964.3,1948.8,8,26,9,24,9,34,22,29,9,1,1966.8,2384.6,1773.3,4,Commercial Art and Graphic Design; Fine Arts; Studio Arts; Miscellaneous Fine Arts
+Mathematics,1923.3,1886.7,9,19,28,25,10,22,25,14,33,24,2048.5,1894.5,1983.9,2,Mathematics; Applied Mathematics
+Electrical engineering,1879.8,1879.8,10,23,58,24,14,18,31,16,23,13,1791.1,1713.2,2353.5,1,Electrical Engineering
+Political science,1870.6,1870.6,11,24,24,24,12,17,27,21,18,7,1856.7,1873.2,2006.7,1,Political Science and Government
+Chemistry,1852.5,1852.5,12,21,41,23,8,21,25,16,27,15,1893.6,1880.1,1869.8,1,Chemistry
+Mechanical engineering,1848.9,1848.9,13,22,54,28,12,26,30,15,26,13,1858.9,1538.0,2247.6,1,Mechanical Engineering
+Foreign languages,1834.8,1814.7,14,21,19,37,10,24,20,22,27,13,1754.2,2174.6,1747.1,2,"French, German, Latin and Other Common Foreign Language Studies; Other Foreign Languages"
+Earth sciences,1824.7,1871.6,15,26,18,22,10,21,29,23,9,-6,1875.1,1955.5,1728.6,4,Geology and Earth Science; Atmospheric Sciences and Meteorology; Oceanography; Geosciences
+Economics,1792.8,1792.8,16,26,31,27,11,27,32,20,9,-7,1736.6,1687.9,2096.7,1,Economics
+Engineering,1788.4,1851.4,17,25,61,27,17,24,33,18,14,-3,1779.9,1636.1,2069.4,19,"General Engineering; Computer Engineering; Chemical Engineering; Industrial and Manufacturing Engineering; Aerospace Engineering; Biomedical Engineering; Miscellaneous Engineering; Biological Engineering; Engineering Mechanics, Physics and Science; Materials Science; Environmental Engineering; Materials Engineering and Materials Science; Architectural Engineering; Nuclear Engineering; Petroleum Engineering; Naval Architecture and Marine Engineering; Metallurgical Engineering; Mining and Mineral Engineering; Geological and Geophysical Engineering"
+Psychology,1731.7,1527.5,18,36,33,34,17,41,31,42,2,-16,1728.9,1679.7,1837.7,7,Psychology; Miscellaneous Psychology; Counseling Psychology; Industrial and Organizational Psychology; Educational Psychology; Clinical Psychology; Social Psychology
+History,1730.4,1684.5,19,40,10,33,18,25,43,37,1,-18,1912.8,1919.3,1419.4,2,History; United States History
+English,1714.1,1582.6,20,25,12,29,15,29,21,29,14,-6,1805.3,1937.4,1456.1,2,English Language and Literature; Composition and Rhetoric
+Biology,1696.5,1758.1,21,28,32,24,10,27,27,29,4,-17,1705.5,1617.4,1822.9,12,Biology; Biochemical Sciences; Physiology; Molecular Biology; Microbiology; Neuroscience; Miscellaneous Biology; Ecology; Zoology; Genetics; Pharmacology; Botany
+Religious studies,1648.9,1648.9,22,26,8,27,10,28,23,28,9,-13,1795.7,1786.7,1303.8,1,Theology and Religious Vocations
+Statistics,1587.7,1587.7,23,18,24,18,7,24,20,16,36,13,1637.0,1521.3,1576.3,1,Statistics and Decision Science
+Criminal justice,1574.1,1724.6,24,33,27,25,17,24,30,36,3,-21,1596.0,1583.9,1546.0,2,Criminal Justice and Fire Protection; Criminology
+Environmental science,1546.5,1546.5,25,27,22,25,12,30,29,25,7,-18,1511.6,1641.1,1476.5,1,Environmental Science
+Communications,1542.1,1631.1,26,23,23,28,11,21,23,22,23,-3,1432.5,1625.5,1533.9,2,Communications; Mass Media
+Civil engineering,1524.9,1524.9,27,17,49,24,11,23,24,10,38,11,1477.2,1356.0,1767.4,1,Civil Engineering
+Nursing,1475.8,1475.8,28,24,36,36,13,25,18,28,18,-10,1512.0,1304.1,1571.4,1,Nursing
+Marketing,1465.8,1465.8,29,18,34,23,11,28,21,16,36,7,1346.8,1402.8,1593.5,1,Marketing and Marketing Research
+Sociology,1449.7,1449.7,30,26,15,29,10,32,23,29,9,-21,1341.8,1639.3,1330.5,1,Sociology
+Liberal arts,1448.7,1490.4,31,23,9,28,8,24,22,24,23,-8,1515.7,1605.3,1123.0,2,Liberal Arts; Humanities
+Finance and accounting,1345.8,1368.7,32,20,42,25,14,17,23,18,31,-1,1386.6,1011.9,1555.0,2,Accounting; Finance
+Public health,1201.4,1201.4,33,21,18,23,10,24,19,22,27,-6,1210.2,1021.2,1244.2,1,Community and Public Health
+Speech/language pathology,1200.9,1200.9,34,19,17,24,6,21,16,21,33,-1,1234.0,1065.3,1184.4,1,Communication Disorders Sciences and Services
+Kinesiology and physical therapy,1136.3,1164.1,35,17,23,18,7,16,17,16,38,3,1150.8,1121.6,1014.0,2,"Physical Fitness, Parks, Recreation and Leisure; Treatment Therapy Professions"
+Business,1130.0,1189.3,36,28,43,31,18,31,30,26,4,-32,1091.4,937.4,1249.6,10,"Business Management and Administration; General Business; Hospitality Management; International Business; Human Resources and Personnel Management; Management Information Systems and Statistics; Miscellaneous Business & Medical Administration; Business Economics; Operations, Logistics and E-Commerce; Actuarial Science"
+Nutrition,1108.1,1108.1,37,25,15,23,10,20,23,27,14,-23,1202.9,884.2,1056.6,1,Nutrition Sciences
+Social work,1101.9,980.8,38,21,9,27,12,14,15,27,27,-11,1234.0,1052.1,841.0,2,Social Work; Human Services and Community Organization
+Education,742.2,823.8,39,27,10,33,11,27,26,29,7,-32,843.6,636.3,476.3,15,Elementary Education; General Education; Early Childhood Education; Art and Music Education; Language and Drama Education; Special Needs Education; Physical and Health Education Teaching; Social Science or History Teacher Education; Secondary Teacher Education; Teacher Education: Multiple Levels; Mathematics Teacher Education; Miscellaneous Education; Science and Computer Teacher Education; School Student Counseling; Educational Administration and Supervision

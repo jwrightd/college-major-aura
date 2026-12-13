@@ -11,7 +11,8 @@ collected.
 **What this is:** a reproducible measurement of what three language models
 collectively think has aura, with honest uncertainty. **What it is not:** an
 objective fact, a survey of real students, or a claim about the worth of any
-field or the people in it.
+field or the people in it. When the ranking is set beside a real poll of
+2,000 US adults, [the two do not line up](#two-outside-checks).
 
 ![Top and bottom 20 majors by aura](figures/01_top_and_bottom.png)
 
@@ -182,13 +183,102 @@ Three things beyond the pre-registration, all exploratory:
 
 ![Running Elo over the tournament](figures/09_elo_race.png)
 
+## Two outside checks
+
+Added after the first write-up, so neither is in the pre-registration. For
+the poll, the primary comparison was fixed in the code and committed before
+any number was computed ([aura/humans.py](aura/humans.py)). Both datasets
+use broader major lists than the census one, so each needed a crosswalk,
+written from the names alone before looking at results
+([aura/external.py](aura/external.py),
+[data/external/crosswalk.csv](data/external/crosswalk.csv)). A broad
+major's aura is the mean rating of the census majors mapped to it, weighted
+by number of graduates.
+
+### Do people agree? Not on this evidence
+
+![Aura against what people find interesting](figures/10_people_vs_models.png)
+
+YouGov asked 2,000 US adults in December 2022 about 40 majors: how
+interesting they would find it, whether it leads to above-average earnings,
+and whether it makes a person more well-rounded. It did not ask about aura.
+39 of the 40 have a counterpart here.
+
+| Poll measure | Rank correlation with aura | 95% interval |
+|---|---:|---|
+| Would find it "very interesting" (primary) | +0.04 | -0.27 to +0.35 |
+| Leads to "above average earnings" | +0.23 | -0.11 to +0.52 |
+| Makes a person "more well-rounded" | -0.02 | -0.35 to +0.31 |
+| Would consider it if choosing today | -0.18 | -0.51 to +0.17 |
+| "Very interesting", ages 18 to 29 | +0.08 | -0.27 to +0.41 |
+
+Every interval includes zero. The poll is not too noisy to show a link:
+about 87% of the variation between majors in the primary measure is signal
+rather than sampling error (the 18 to 29 figure is much noisier, at 47%).
+All three questions together predict aura worse than guessing the average
+(leave-one-out R² of -0.13).
+
+The disagreements are large. People's favourites are History (40% say very
+interesting), Psychology (36%) and Criminal Justice (33%); the models put
+those 19th, 18th and 24th of 39. The models' favourites are Physics,
+Architecture, Performing Arts and Philosophy; people put those 18th, 18th,
+33rd and 31st. Business is 4th for people and 36th for the models.
+
+What this does and does not show: "would I find this interesting to study"
+is not the same question as "does this have aura", so the poll cannot say
+the ranking is wrong. It does mean there is still no human evidence that
+the ranking is right.
+
+Two patterns found while looking, both exploratory and unadjusted for the
+number of comparisons made:
+
+- **The models lean towards what men find interesting.** Aura correlates
+  +0.37 with the share of men who find a major very interesting (interval
+  +0.06 to +0.63) and -0.27 with the share of women (-0.51 to +0.02). The
+  gap of 0.64 has an interval of 0.26 to 0.98. Men's and women's interest
+  rankings are themselves unrelated (+0.02). This fits the share-of-women
+  result in finding 4.
+- **"What would most students say" follows perceived pay.** Aura under the
+  consensus wording correlates +0.57 with the share of people who think a
+  major pays above average (+0.29 to +0.77). Under the party wording the
+  figure is -0.10 (-0.42 to +0.23). This fits finding 3.
+
+### Does the job-market story survive 2024 data? Mostly
+
+![Aura against 2024 pay and unemployment](figures/11_jobs_2024.png)
+
+The New York Fed publishes 2024 outcomes for 73 majors; 72 could be matched,
+covering 142 of the 173 census majors.
+
+- **Starting pay still explains about 8% of aura.** Median wage at ages 22
+  to 27 correlates +0.23 with aura (interval -0.02 to +0.46), R² 0.079. The
+  2010-2012 earnings give R² 0.078 on the same 72 majors. Pay rankings
+  barely moved between the two vintages (correlation 0.90).
+- **Mid-career pay matters more.** Median wage at ages 35 to 45 correlates
+  +0.45 (+0.21 to +0.66), R² 0.28. Aura follows where a major ends up more
+  than where it starts.
+- **Majors with more unemployment have more aura.** Correlation +0.52 (+0.29
+  to +0.71). Physics, Anthropology, Computer Engineering and Fine Arts
+  graduates are unemployed at 6% to 8%; most teaching degrees are under 3%.
+  Treat the size with care: unemployment by major is unstable between
+  vintages (correlation 0.22), and the 2010-2012 figure gives +0.34.
+- **Underemployment and graduate-degree share do not matter** (+0.01 and
+  +0.14).
+
+Five 2024 features together reach a cross-validated R² of 0.38 to 0.48
+across 72 majors. Most aura for the pay: Performing Arts, Architecture,
+Anthropology, Physics, Fine Arts. Least: Family and Consumer Sciences and
+four education majors.
+
 ## Limitations
 
 - **One model family.** All three judges are Claude models. Their high
   agreement shows a consistent shared view, which is not the same as being
   right about what people think. Biases they share are invisible here.
-- **No human votes.** Nothing in this repo checks the ranking against real
-  students. The one independent check (embeddings) is weak.
+- **No human evidence for the ranking.** Nobody was asked to rate aura. The
+  one human dataset compared here, a poll about interest, pay and
+  well-roundedness, shows no relationship with the ranking, and the
+  embedding check is weak.
 - **Names only.** Judges saw the census name of each major and nothing else.
   "Astronomy and Astrophysics" may simply be a better name than
   "Miscellaneous Education". Vague catch-all names are penalised.
@@ -199,7 +289,12 @@ Three things beyond the pre-registration, all exploratory:
   intervals describe "these judges, other matchups", not "other judges".
 - **Exact model versions were not recorded**, only the tier names. The
   judging ran in December 2026.
-- **Old job data.** Earnings and employment figures are from 2010-2012.
+- **Old job data in the main drivers model.** Its figures are from
+  2010-2012. The 2024 re-check uses 72 broader majors instead of 173.
+- **Hand-built crosswalks.** Matching census majors to the poll's 40 and the
+  Fed's 73 is a judgment call. 59 census majors have no poll counterpart
+  and 31 have no clear Fed counterpart; those are left out, not guessed.
+  The Fed's own grouping is not published on its data page.
 - **Tiers are a convenience.** The breaks are k-means cuts on a continuous
   scale, and majors next to a boundary could sit on either side.
 
@@ -219,10 +314,17 @@ python -m aura.diagnostics     # the six checks
 python -m aura.drivers         # regressions + SHAP
 python -m aura.framing         # party vs consensus shift
 python -m aura.embed           # embedding cross-check (downloads a ~90 MB model)
+python -m aura.humans          # aura vs the YouGov poll
+python -m aura.jobs2024        # aura vs NY Fed 2024 outcomes
 python -m aura.plots           # figures/
 python -m aura.report          # RANKING.md
-pytest                         # 9 tests on the rating model and scheduler
+pytest                         # 14 tests
 ```
+
+The cleaned poll and Fed tables are committed in `data/external/`. The
+source files themselves are not redistributed; to rebuild the tables,
+download them from the links in [aura/external.py](aura/external.py) and run
+`python -m aura.external` (needs `pdftotext`).
 
 The judging step is the part a script cannot replay. Each file in
 `data/batches/` was handed to one Claude agent with the prompt in
@@ -241,10 +343,20 @@ aura/                data, schedule, prompts, ingest, Bradley-Terry, checks, mod
 data/batches/        the exact text each judge saw
 data/answers/        the judges' raw answers
 data/matches.csv     12,384 judgments, one per row
+data/external/       cleaned YouGov poll, NY Fed 2024 table, crosswalk
 results/             ratings, checks, model outputs (every figure's table twin)
 figures/             charts
-tests/               tests for the rating model and scheduler
+tests/               tests for the rating model, scheduler, poll parser and crosswalks
 ```
 
-Major list and job-market data: FiveThirtyEight, "The Economic Guide To
-Picking A College Major", from the American Community Survey 2010-2012 PUMS.
+## Sources
+
+- Major list and 2010-2012 job-market data: FiveThirtyEight, "The Economic
+  Guide To Picking A College Major", from the American Community Survey
+  2010-2012 PUMS.
+- Poll: YouGov, "College Majors" survey, 19-30 December 2022, 2,000 US adult
+  citizens.
+  [Article](https://yougov.com/en-us/articles/45458-americans-rankings-40-college-majors-poll).
+- 2024 outcomes: Federal Reserve Bank of New York, "The Labor Market for
+  Recent College Graduates", outcomes by major, released 4 February 2026.
+  [Page](https://www.newyorkfed.org/research/college-labor-market).

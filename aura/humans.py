@@ -87,7 +87,9 @@ def main() -> None:
         entry["range_pct"] = [int(df[m].min()), int(df[m].max())]
         report["correlation_with_aura"][m] = entry
         report["sensitivity_unweighted_group_mean"][m] = float(spearmanr(df[m], df["elo_unweighted"])[0])
-        report["by_question_wording_exploratory"][m] = {v: float(spearmanr(df[m], df[f"elo_{v}"])[0]) for v in ("bare", "party", "consensus")}
+        report["by_question_wording_exploratory"][m] = {
+            v: spearman_ci(df[m].to_numpy(float), df[f"elo_{v}"].to_numpy()) for v in ("bare", "party", "consensus")
+        }
 
     # Exploratory: how much of aura do the three poll questions explain together?
     X = df[["interest_very", "earn_above", "rounded_more"]].to_numpy(float)
@@ -100,10 +102,16 @@ def main() -> None:
         "elo_per_sd": dict(zip(["interest_very", "earn_above", "rounded_more"], map(float, fit.coef_))),
     }
     # Exploratory: do men and women differ in which majors they find interesting, and whom do the models resemble?
+    men, women = df["interest_top_men"].to_numpy(float), df["interest_top_women"].to_numpy(float)
+    rng = np.random.default_rng(1)
+    idx = rng.integers(0, len(df), size=(4000, len(df)))
+    diff = np.array([spearmanr(men[i], elo[i])[0] - spearmanr(women[i], elo[i])[0] for i in idx])
     report["by_gender_exploratory"] = {
-        "men": spearman_ci(df["interest_top_men"].to_numpy(float), elo),
-        "women": spearman_ci(df["interest_top_women"].to_numpy(float), elo),
-        "men_vs_women_interest": float(spearmanr(df["interest_top_men"], df["interest_top_women"])[0]),
+        "men": spearman_ci(men, elo),
+        "women": spearman_ci(women, elo),
+        "men_minus_women": {"difference": float(spearmanr(men, elo)[0] - spearmanr(women, elo)[0]), "ci95": [float(x) for x in np.nanpercentile(diff, [2.5, 97.5])]},
+        "men_vs_women_interest": float(spearmanr(men, women)[0]),
+        "typical_n_per_major": {"men": int(df["n_interest_men"].median()), "women": int(df["n_interest_women"].median())},
     }
 
     df["aura_rank"] = df["elo"].rank(ascending=False).astype(int)
@@ -121,10 +129,15 @@ def main() -> None:
         flag = "PRIMARY " if m == PRIMARY else "        "
         rel = f"  reliability {e['poll_reliability']:.2f}" if "poll_reliability" in e else ""
         print(f"{flag}{e['label']:<42} rho {e['rho']:+.2f} [{e['ci95'][0]:+.2f}, {e['ci95'][1]:+.2f}]  p {e['p']:.3g}  unweighted {report['sensitivity_unweighted_group_mean'][m]:+.2f}{rel}")
-    print("by wording:", {m: {k: round(v, 2) for k, v in d.items()} for m, d in report["by_question_wording_exploratory"].items()})
+    for m, d in report["by_question_wording_exploratory"].items():
+        print(f"  by wording, {m:<24}", "  ".join(f"{v} {e['rho']:+.2f} [{e['ci95'][0]:+.2f}, {e['ci95'][1]:+.2f}]" for v, e in d.items()))
     print("three-question model:", {k: (round(v, 2) if isinstance(v, float) else {a: round(b) for a, b in v.items()}) for k, v in report["three_question_model_exploratory"].items()})
     g = report["by_gender_exploratory"]
-    print(f"interest among men vs aura {g['men']['rho']:+.2f}, among women {g['women']['rho']:+.2f}; men vs women {g['men_vs_women_interest']:+.2f}")
+    d = g["men_minus_women"]
+    print(
+        f"interest among men vs aura {g['men']['rho']:+.2f} {[round(x, 2) for x in g['men']['ci95']]}, among women {g['women']['rho']:+.2f} {[round(x, 2) for x in g['women']['ci95']]};",
+        f"difference {d['difference']:+.2f} {[round(x, 2) for x in d['ci95']]}; men vs women {g['men_vs_women_interest']:+.2f}",
+    )
     print("models rate higher than people:", report["models_like_it_more_than_people"])
     print("people rate higher than models:", report["people_like_it_more_than_models"])
 

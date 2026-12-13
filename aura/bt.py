@@ -96,6 +96,11 @@ def _newton(
     ia, ib = c.ia, c.ib
     eye = np.eye(n)
 
+    def objective(th: np.ndarray, ga: float) -> float:
+        z = th[ia] - th[ib] + ga
+        return float(np.sum(wins * z - trials * np.logaddexp(0.0, z)) - 0.5 * lam * np.sum(th**2))
+
+    obj = objective(theta, gamma)
     for it in range(1, max_iter + 1):
         p = expit(theta[ia] - theta[ib] + gamma)
         resid = wins - trials * p
@@ -116,7 +121,7 @@ def _newton(
         np.add.at(hess[:, n], ia, w)
         np.add.at(hess[:, n], ib, -w)
         hess[n, :n] = hess[:n, n]
-        hess[n, n] = w.sum()
+        hess[n, n] = w.sum() + 1e-9
         if not order_effect:
             hess[n, :] = 0.0
             hess[:, n] = 0.0
@@ -124,9 +129,17 @@ def _newton(
             grad[n] = 0.0
 
         step = np.linalg.solve(hess, grad)
-        theta += step[:n]
-        gamma += step[n]
-        if np.max(np.abs(step)) < tol:
+        # Backtrack if the full Newton step overshoots. This matters when a
+        # resample leaves a major nearly undefeated and the likelihood is flat.
+        t = 1.0
+        while True:
+            new_theta, new_gamma = theta + t * step[:n], gamma + t * step[n]
+            new_obj = objective(new_theta, new_gamma)
+            if new_obj >= obj - 1e-12 or t < 1e-6:
+                break
+            t *= 0.5
+        theta, gamma, obj = new_theta, new_gamma, new_obj
+        if t * np.max(np.abs(step)) < tol:
             break
 
     cov = np.linalg.inv(hess)

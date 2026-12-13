@@ -92,3 +92,19 @@ def test_swiss_rounds_pair_close_ratings():
     rand = make_rounds(60, 3, rng, seen=set())
     gap = lambda pairs: np.mean([abs(theta[i] - theta[j]) for i, j in pairs])
     assert gap(swiss) < 0.5 * gap(rand)
+
+
+def test_bootstrap_survives_lopsided_data():
+    # Very decisive judges: most games are blowouts and several items go
+    # undefeated in some resamples. The solver has to stay finite.
+    rng = np.random.default_rng(7)
+    n = 30
+    theta = rng.normal(0, 4.0, n)
+    rows = []
+    for i in range(n):
+        for j in rng.choice([k for k in range(n) if k != i], size=4, replace=False):
+            for a, b in ((i, j), (j, i)):
+                rows.append((a, b, int(rng.random() < expit(theta[a] - theta[b]))))
+    matches = pd.DataFrame(rows, columns=["code_a", "code_b", "first_won"])
+    draws, gammas = bootstrap(matches, np.arange(n), n_boot=100, seed=1)
+    assert np.isfinite(draws).all() and np.isfinite(gammas).all()

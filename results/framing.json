@@ -1,0 +1,97 @@
+{
+  "definition": "shift = Elo under the party framing minus Elo under the consensus framing",
+  "n_boot": 500,
+  "shift_sd_elo": 331.7398477020189,
+  "share_of_majors_with_clear_shift": 0.5433526011560693,
+  "order_effect_log_odds_by_framing": {
+    "bare": 0.4497804085172579,
+    "party": 0.49397762443253873,
+    "consensus": 0.5819496066767014
+  },
+  "mean_shift_by_category": {
+    "Arts": 517.0673621495633,
+    "Humanities & Liberal Arts": 453.95976288336595,
+    "Agriculture & Natural Resources": 278.7557308051217,
+    "Interdisciplinary": 171.83869910675526,
+    "Education": 161.7175514208946,
+    "Industrial Arts & Consumer Services": 138.7132967267427,
+    "Social Science": 80.60612229718646,
+    "Communications & Journalism": 67.33996575120352,
+    "Psychology & Social Work": 40.59634271663851,
+    "Physical Sciences": 14.018433881467695,
+    "Biology & Life Science": -50.31066392864404,
+    "Law & Public Policy": -78.11842070027978,
+    "Health": -213.2232423347613,
+    "Computers & Mathematics": -244.67580532581516,
+    "Business": -280.27467553748215,
+    "Engineering": -309.5016099061939
+  },
+  "largest_party_gains": [
+    [
+      "Art History and Criticism",
+      930.0
+    ],
+    [
+      "Library Science",
+      811.0
+    ],
+    [
+      "Studio Arts",
+      766.0
+    ],
+    [
+      "Miscellaneous Fine Arts",
+      735.0
+    ],
+    [
+      "Forestry",
+      695.0
+    ],
+    [
+      "Fine Arts",
+      611.0
+    ],
+    [
+      "Commercial Art and Graphic Design",
+      582.0
+    ],
+    [
+      "Composition and Rhetoric",
+      580.0
+    ]
+  ],
+  "largest_consensus_gains": [
+    [
+      "Accounting",
+      -731.0
+    ],
+    [
+      "Computer Science",
+      -715.0
+    ],
+    [
+      "Mechanical Engineering",
+      -710.0
+    ],
+    [
+      "Computer Engineering",
+      -666.0
+    ],
+    [
+      "Mathematics and Computer Science",
+      -657.0
+    ],
+    [
+      "Electrical Engineering",
+      -640.0
+    ],
+    [
+      "Biomedical Engineering",
+      -561.0
+    ],
+    [
+      "Computer and Information Systems",
+      -543.0
+    ]
+  ]
+}

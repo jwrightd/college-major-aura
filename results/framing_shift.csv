@@ -1,0 +1,174 @@
+code,major,category,elo_bare,elo_party,elo_consensus,shift,shift_lo,shift_hi,clear
+6006,Art History and Criticism,Humanities & Liberal Arts,1850.6,2385.9,1456.2,929.7,720.9,1415.9,True
+3501,Library Science,Education,1170.2,1207.1,395.9,811.2,531.4,1215.4,True
+6007,Studio Arts,Arts,1968.5,2519.2,1753.3,765.9,563.1,1078.5,True
+6099,Miscellaneous Fine Arts,Arts,1821.8,2294.8,1559.8,735.0,570.5,992.9,True
+1302,Forestry,Agriculture & Natural Resources,1577.3,1990.9,1296.1,694.7,528.3,980.1,True
+6000,Fine Arts,Arts,2157.8,2561.9,1950.6,611.3,343.1,927.6,True
+6004,Commercial Art and Graphic Design,Arts,1833.8,2238.0,1655.8,582.1,435.7,862.1,True
+3302,Composition and Rhetoric,Humanities & Liberal Arts,1377.5,1711.9,1132.2,579.6,381.2,878.1,True
+2314,Art and Music Education,Education,1286.3,1422.9,878.3,544.6,335.1,957.2,True
+2603,Other Foreign Languages,Humanities & Liberal Arts,1562.2,2268.7,1727.8,540.9,335.0,841.8,True
+3602,Botany,Biology & Life Science,1431.1,1664.4,1135.7,528.7,355.1,779.1,True
+6001,Drama and Theater Arts,Arts,2232.5,2511.5,1990.3,521.2,289.1,778.0,True
+6402,History,Humanities & Liberal Arts,1917.6,1923.7,1417.6,506.1,320.1,797.8,True
+3402,Humanities,Humanities & Liberal Arts,1543.3,1770.1,1280.9,489.2,285.8,819.5,True
+4901,Theology and Religious Vocations,Humanities & Liberal Arts,1795.7,1786.7,1303.8,482.8,307.4,800.2,True
+3401,Liberal Arts,Humanities & Liberal Arts,1513.1,1589.9,1108.3,481.6,254.0,798.5,True
+3301,English Language and Literature,Humanities & Liberal Arts,1847.0,1959.3,1487.7,471.7,260.2,719.8,True
+5504,Geography,Social Science,1485.8,1539.6,1075.9,463.7,254.6,757.0,True
+1199,Miscellaneous Agriculture,Agriculture & Natural Resources,957.1,761.4,331.9,429.5,233.8,719.3,True
+6003,Visual and Performing Arts,Arts,2056.9,2416.0,1988.1,427.9,268.9,642.1,True
+2901,Family and Consumer Sciences,Industrial Arts & Consumer Services,680.2,492.5,68.0,424.5,187.3,742.3,True
+4801,Philosophy and Religious Studies,Humanities & Liberal Arts,2140.9,2478.2,2065.1,413.1,76.0,761.5,True
+1106,Soil Science,Agriculture & Natural Resources,1072.4,1196.1,788.8,407.3,213.5,666.5,True
+2602,"French, German, Latin and Other Common Foreign Language Studies",Humanities & Liberal Arts,1798.8,2152.7,1751.6,401.1,108.9,682.1,True
+6002,Music,Arts,2289.6,2652.0,2253.9,398.2,172.1,707.3,True
+1501,"Area, Ethnic and Civilization Studies",Humanities & Liberal Arts,1396.6,1880.3,1484.2,396.1,79.3,746.2,True
+2601,Linguistics and Comparative Language and Literature,Humanities & Liberal Arts,1904.2,2179.0,1789.8,389.2,225.1,605.0,True
+5599,Miscellaneous Social Sciences,Social Science,929.6,1186.1,810.8,375.3,138.9,705.7,True
+1105,Plant Science and Agronomy,Agriculture & Natural Resources,1265.6,1147.0,788.7,358.3,135.8,664.8,True
+5004,Geology and Earth Science,Physical Sciences,1813.2,1899.0,1549.4,349.7,177.3,587.2,True
+1101,Agriculture Production and Management,Agriculture & Natural Resources,1026.6,916.0,575.3,340.6,125.8,586.1,True
+3201,Court Reporting,Law & Public Policy,821.8,931.6,592.6,339.0,80.9,628.6,True
+5507,Sociology,Social Science,1341.8,1639.3,1330.5,308.8,59.9,601.5,True
+2201,Cosmetology Services and Culinary Arts,Industrial Arts & Consumer Services,1717.9,1690.8,1385.2,305.7,35.4,631.3,True
+2313,Language and Drama Education,Education,1211.9,1533.0,1262.6,270.5,23.9,567.0,True
+1303,Natural Resources Management,Agriculture & Natural Resources,1409.0,1506.9,1240.5,266.5,75.4,489.7,True
+1100,General Agriculture,Agriculture & Natural Resources,967.8,831.3,568.4,262.9,2.2,493.7,True
+5502,Anthropology and Archeology,Humanities & Liberal Arts,2055.4,2427.5,2167.7,259.8,-33.6,599.0,False
+4001,Intercultural and International Studies,Humanities & Liberal Arts,1591.2,1911.3,1660.0,251.3,62.5,482.3,True
+2399,Miscellaneous Education,Education,704.3,403.5,161.4,242.1,-146.5,611.6,False
+5601,Construction Services,Industrial Arts & Consumer Services,1041.4,1003.7,761.9,241.8,57.2,504.7,True
+5206,Social Psychology,Psychology & Social Work,1591.1,1749.4,1510.7,238.7,7.5,464.4,True
+5006,Oceanography,Physical Sciences,2057.2,2285.1,2057.0,228.1,3.1,482.7,True
+5404,Social Work,Psychology & Social Work,1315.1,1100.2,879.2,221.0,25.0,433.7,True
+6403,United States History,Humanities & Liberal Arts,1688.4,1720.3,1503.1,217.1,76.4,396.4,True
+2312,Teacher Education: Multiple Levels,Education,762.9,484.7,298.3,186.5,-129.0,468.2,False
+2307,Early Childhood Education,Education,636.3,428.6,243.0,185.7,-108.3,437.0,False
+4101,"Physical Fitness, Parks, Recreation and Leisure",Industrial Arts & Consumer Services,1104.9,1123.1,944.1,179.0,-91.0,524.8,False
+4000,Multi/Interdisciplinary Studies,Interdisciplinary,993.9,1277.5,1105.6,171.8,-20.0,397.2,False
+3604,Ecology,Biology & Life Science,1629.6,1780.4,1608.9,171.5,-18.6,373.9,False
+2304,Elementary Education,Education,777.9,560.4,395.1,165.3,-179.8,506.8,False
+1301,Environmental Science,Biology & Life Science,1511.6,1641.1,1476.5,164.6,3.2,363.3,True
+5403,Human Services and Community Organization,Psychology & Social Work,770.9,777.3,623.1,154.2,-143.4,505.3,False
+2306,Physical and Health Education Teaching,Education,904.1,656.1,506.4,149.6,-177.4,485.9,False
+1902,Journalism,Communications & Journalism,1971.5,2037.2,1898.1,139.2,-25.8,344.4,False
+1901,Communications,Communications & Journalism,1355.7,1586.3,1449.4,137.0,-60.8,336.3,False
+2300,General Education,Education,704.5,368.9,236.0,132.9,-130.1,394.0,False
+5203,Counseling Psychology,Psychology & Social Work,1357.0,1470.6,1341.2,129.5,-58.6,371.5,False
+2309,Secondary Teacher Education,Education,954.7,725.3,615.7,109.7,-197.5,422.0,False
+6211,Hospitality Management,Business,1207.0,1185.6,1077.0,108.6,-175.4,483.3,False
+2308,Science and Computer Teacher Education,Education,1041.3,807.0,700.3,106.7,-250.0,561.7,False
+5299,Miscellaneous Psychology,Psychology & Social Work,1332.2,1420.7,1319.0,101.7,-112.8,369.6,False
+5001,Astronomy and Astrophysics,Physical Sciences,2704.5,2894.7,2797.6,97.1,-207.6,444.1,False
+6005,"Film, Video and Photographic Arts",Arts,2345.3,2668.8,2573.8,95.1,-209.0,448.4,False
+1401,Architecture,Engineering,2265.0,2583.8,2493.2,90.6,-243.5,355.6,False
+5500,General Social Sciences,Social Science,1206.6,1036.0,949.9,86.0,-52.6,269.3,False
+1904,Advertising and Public Relations,Communications & Journalism,1718.8,1817.6,1732.3,85.3,-88.3,242.9,False
+5005,Geosciences,Physical Sciences,1834.9,1729.1,1644.2,84.9,-63.5,245.2,False
+2106,"Computer Administration, Management and Security",Computers & Mathematics,1549.2,1748.2,1678.7,69.5,-192.3,361.1,False
+2411,Geological and Geophysical Engineering,Engineering,1663.8,1980.4,1914.7,65.7,-186.9,340.5,False
+1104,Food Science,Agriculture & Natural Resources,1265.4,1340.1,1286.5,53.6,-112.5,209.7,False
+5503,Criminology,Social Science,1838.2,2072.4,2020.3,52.2,-255.6,345.6,False
+2416,Mining and Mineral Engineering,Engineering,1644.1,1671.8,1623.8,48.1,-155.2,245.3,False
+2311,Social Science or History Teacher Education,Education,1100.1,722.6,676.1,46.4,-210.4,311.3,False
+5701,"Electrical, Mechanical and Precision Technologies and Production",Industrial Arts & Consumer Services,1219.9,1090.4,1050.8,39.5,-184.8,268.8,False
+5301,Criminal Justice and Fire Protection,Law & Public Policy,1564.5,1520.4,1484.4,36.0,-138.3,257.2,False
+2001,Communication Technologies,Computers & Mathematics,1257.1,1305.2,1270.5,34.7,-214.5,329.6,False
+3699,Miscellaneous Biology,Biology & Life Science,1313.9,1249.9,1218.0,32.0,-180.9,232.2,False
+2303,School Student Counseling,Education,674.1,847.3,816.7,30.6,-216.7,250.0,False
+6104,Medical Assisting Services,Health,824.1,568.4,549.8,18.6,-357.4,400.8,False
+1103,Animal Sciences,Agriculture & Natural Resources,1446.9,1421.0,1406.3,14.7,-192.5,174.6,False
+2503,Industrial Production Technologies,Engineering,688.8,823.6,810.2,13.4,-229.9,219.7,False
+4007,Interdisciplinary Social Sciences,Social Science,1050.6,1197.2,1184.0,13.2,-225.4,301.3,False
+5003,Chemistry,Physical Sciences,1893.6,1880.1,1869.8,10.3,-209.9,256.6,False
+3701,Applied Mathematics,Computers & Mathematics,1812.0,1898.9,1915.1,-16.2,-209.1,228.3,False
+2415,Metallurgical Engineering,Engineering,1878.5,1709.2,1729.1,-19.9,-189.9,154.1,False
+3607,Pharmacology,Biology & Life Science,1691.8,1806.7,1831.8,-25.1,-234.9,164.9,False
+3606,Microbiology,Biology & Life Science,1723.8,1684.5,1711.0,-26.5,-260.3,197.6,False
+5505,International Relations,Social Science,2113.5,2241.6,2273.0,-31.4,-259.8,189.7,False
+5102,"Nuclear, Industrial Radiology and Biological Technologies",Physical Sciences,1648.1,1704.4,1740.5,-36.2,-268.1,172.5,False
+5002,Atmospheric Sciences and Meteorology,Physical Sciences,1954.1,2022.3,2059.9,-37.6,-211.1,144.5,False
+1102,Agricultural Economics,Agriculture & Natural Resources,951.3,819.8,860.2,-40.4,-242.4,163.3,False
+5402,Public Policy,Law & Public Policy,1670.5,1585.0,1632.2,-47.2,-328.3,221.6,False
+3702,Statistics and Decision Science,Computers & Mathematics,1637.0,1521.3,1576.3,-54.9,-237.3,158.9,False
+3601,Biochemical Sciences,Biology & Life Science,1746.9,1905.5,1965.5,-59.9,-226.5,128.8,False
+2310,Special Needs Education,Education,963.1,732.1,795.1,-63.0,-304.4,189.6,False
+5901,Transportation Sciences and Technologies,Industrial Arts & Consumer Services,1136.9,1243.4,1309.5,-66.0,-362.4,177.9,False
+5000,Physical Sciences,Physical Sciences,1679.4,1652.2,1722.9,-70.7,-247.7,95.2,False
+6109,Treatment Therapy Professions,Health,1269.0,1117.7,1194.3,-76.7,-298.1,121.2,False
+5202,Clinical Psychology,Psychology & Social Work,1997.8,1900.1,1977.6,-77.5,-353.4,192.1,False
+4006,Cognitive Science and Biopsychology,Biology & Life Science,2010.5,2222.3,2302.9,-80.6,-380.6,166.3,False
+2417,Naval Architecture and Marine Engineering,Engineering,2036.2,2182.1,2264.3,-82.1,-310.4,124.7,False
+1903,Mass Media,Communications & Journalism,1743.9,1784.1,1876.1,-92.1,-314.1,85.2,False
+3700,Mathematics,Computers & Mathematics,2064.7,1894.2,1988.6,-94.4,-389.6,163.1,False
+5205,Industrial and Organizational Psychology,Psychology & Social Work,1456.3,1471.5,1572.8,-101.3,-309.0,130.5,False
+6102,Communication Disorders Sciences and Services,Health,1234.0,1065.3,1184.4,-119.1,-329.0,120.6,False
+2301,Educational Administration and Supervision,Education,759.9,419.6,547.7,-128.1,-441.8,203.1,False
+6210,International Business,Business,1482.6,1649.9,1780.0,-130.1,-389.6,102.4,False
+5201,Educational Psychology,Psychology & Social Work,1137.4,970.3,1100.9,-130.6,-487.3,155.8,False
+5506,Political Science and Government,Social Science,1856.7,1873.2,2006.7,-133.5,-408.3,107.8,False
+6105,Medical Technologies Technicians,Health,1035.8,938.2,1072.1,-133.9,-399.9,96.3,False
+3801,Military Technologies,Industrial Arts & Consumer Services,1937.8,1963.2,2116.6,-153.4,-414.7,96.7,False
+3611,Neuroscience,Biology & Life Science,2241.4,2382.9,2537.1,-154.1,-483.7,156.0,False
+6199,Miscellaneous Health Medical Professions,Health,1041.7,914.9,1080.5,-165.6,-364.8,15.6,False
+5200,Psychology,Psychology & Social Work,1747.9,1693.4,1863.7,-170.3,-390.7,11.7,False
+4002,Nutrition Sciences,Health,1202.9,884.2,1056.6,-172.4,-431.8,115.2,False
+5007,Physics,Physical Sciences,2485.6,2381.4,2562.8,-181.4,-429.5,8.7,False
+6206,Marketing and Marketing Research,Business,1346.8,1402.8,1593.5,-190.7,-378.5,-47.8,True
+3609,Zoology,Biology & Life Science,1804.7,1918.5,2111.9,-193.4,-363.3,-40.7,True
+2305,Mathematics Teacher Education,Education,979.2,767.1,970.3,-203.3,-445.9,4.9,False
+2599,Miscellaneous Engineering Technologies,Engineering,965.4,915.4,1120.0,-204.6,-478.3,12.4,False
+6299,Miscellaneous Business & Medical Administration,Business,656.7,501.6,706.5,-204.9,-551.8,95.6,False
+2105,Information Sciences,Computers & Mathematics,1360.6,1419.1,1641.5,-222.4,-398.6,-35.5,True
+6110,Community and Public Health,Health,1210.2,1021.2,1244.2,-223.0,-446.3,-31.6,True
+5401,Public Administration,Law & Public Policy,1231.8,918.2,1141.4,-223.2,-496.1,52.3,False
+2499,Miscellaneous Engineering,Engineering,1435.3,1354.9,1586.4,-231.5,-448.0,-51.6,True
+2101,Computer Programming and Data Processing,Computers & Mathematics,1564.0,1402.1,1643.7,-241.6,-481.1,-57.0,True
+6205,Business Economics,Business,1480.3,1266.0,1507.9,-241.8,-494.6,-24.3,True
+3605,Genetics,Biology & Life Science,2064.4,2058.0,2300.6,-242.6,-522.5,27.3,False
+3603,Molecular Biology,Biology & Life Science,1982.8,1949.1,2195.7,-246.6,-520.8,-58.8,True
+2107,Computer Networking and Telecommunications,Computers & Mathematics,1098.3,1322.4,1573.9,-251.6,-473.8,-67.9,True
+3600,Biology,Biology & Life Science,1677.6,1519.7,1771.9,-252.2,-526.1,-22.0,True
+6204,"Operations, Logistics and E-Commerce",Business,940.4,797.0,1050.0,-253.0,-486.1,-6.7,True
+2502,Electrical Engineering Technology,Engineering,1313.4,991.2,1245.1,-253.8,-495.4,-62.6,True
+2412,Industrial and Manufacturing Engineering,Engineering,1492.2,1269.5,1534.9,-265.4,-574.0,-23.9,True
+6107,Nursing,Health,1512.0,1304.1,1571.4,-267.3,-489.2,-69.3,True
+2413,Materials Engineering and Materials Science,Engineering,1608.1,1765.7,2038.8,-273.1,-518.7,-128.0,True
+5008,Materials Science,Engineering,1707.5,1656.0,1930.2,-274.2,-487.8,-137.6,True
+6106,Health and Medical Preparatory Programs,Health,1194.8,1073.8,1353.5,-279.7,-592.7,-53.6,True
+6202,Actuarial Science,Business,1637.6,1359.9,1641.4,-281.5,-533.6,-91.7,True
+5098,Multi-Disciplinary or General Science,Physical Sciences,1286.1,1152.1,1456.0,-303.9,-564.0,-112.9,True
+2504,Mechanical Engineering Related Technologies,Engineering,1136.5,935.6,1246.9,-311.4,-570.0,-117.0,True
+2401,Aerospace Engineering,Engineering,2464.8,2519.2,2830.6,-311.4,-640.6,7.4,False
+6209,Human Resources and Personnel Management,Business,886.2,571.2,884.6,-313.4,-654.0,-6.0,True
+3608,Physiology,Biology & Life Science,1553.8,1459.4,1779.3,-320.0,-628.7,-80.1,True
+2403,Architectural Engineering,Engineering,1742.6,1745.2,2067.6,-322.4,-540.8,-147.1,True
+6207,Finance,Business,1860.9,1526.8,1856.5,-329.7,-553.9,-122.5,True
+6200,General Business,Business,1002.8,774.9,1110.8,-335.9,-571.2,-83.7,True
+6103,Health and Medical Administrative Services,Health,783.7,458.2,798.2,-340.0,-686.5,-90.1,True
+2418,Nuclear Engineering,Engineering,2340.7,2376.5,2716.6,-340.1,-605.9,-110.9,True
+6100,General Medical and Health Services,Health,1206.1,1027.8,1368.2,-340.4,-675.3,-118.8,True
+2410,Environmental Engineering,Engineering,1518.8,1546.9,1891.5,-344.6,-601.6,-145.2,True
+2409,"Engineering Mechanics, Physics and Science",Engineering,2068.2,2085.9,2445.7,-359.8,-663.8,-132.2,True
+6212,Management Information Systems and Statistics,Business,1361.4,1105.5,1472.9,-367.4,-629.3,-184.2,True
+2501,Engineering and Industrial Management,Engineering,1327.1,1209.1,1578.2,-369.1,-596.7,-188.6,True
+2400,General Engineering,Engineering,1456.3,1331.2,1704.5,-373.3,-638.4,-118.0,True
+6203,Business Management and Administration,Business,1115.5,992.4,1365.7,-373.3,-653.6,-144.0,True
+2500,Engineering Technologies,Engineering,1128.9,1017.1,1397.3,-380.2,-649.2,-173.4,True
+5501,Economics,Social Science,1736.6,1687.9,2096.7,-408.8,-686.9,-224.4,True
+2406,Civil Engineering,Engineering,1477.2,1356.0,1767.4,-411.4,-663.0,-221.9,True
+6108,"Pharmacy, Pharmaceutical Sciences and Administration",Health,1706.9,1448.4,1907.6,-459.2,-701.5,-259.1,True
+2402,Biological Engineering,Engineering,1764.3,1732.1,2208.7,-476.6,-758.9,-261.7,True
+3202,Pre-Law and Legal Studies,Law & Public Policy,1812.2,1738.4,2233.6,-495.2,-828.6,-276.7,True
+2405,Chemical Engineering,Engineering,1811.8,1721.1,2226.4,-505.3,-725.2,-322.7,True
+2419,Petroleum Engineering,Engineering,1867.4,1798.0,2304.8,-506.9,-781.5,-295.9,True
+2100,Computer and Information Systems,Computers & Mathematics,1552.4,1204.0,1746.5,-542.6,-785.6,-331.9,True
+2404,Biomedical Engineering,Engineering,2013.2,1859.6,2420.3,-560.6,-917.1,-315.4,True
+2408,Electrical Engineering,Engineering,1791.1,1713.2,2353.5,-640.4,-960.2,-391.9,True
+4005,Mathematics and Computer Science,Computers & Mathematics,1915.0,1672.5,2329.5,-657.0,-1011.7,-409.9,True
+2407,Computer Engineering,Engineering,2082.4,1690.4,2356.0,-665.5,-943.2,-500.0,True
+2414,Mechanical Engineering,Engineering,1858.9,1538.0,2247.6,-709.6,-992.9,-511.7,True
+2102,Computer Science,Computers & Mathematics,1983.5,1821.1,2536.0,-714.9,-1031.3,-519.1,True
+6201,Accounting,Business,969.9,559.6,1290.1,-730.5,-1084.6,-539.8,True
